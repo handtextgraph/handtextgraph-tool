@@ -9,7 +9,7 @@ export default function Page() {
   return (
     <ToolPage slug="calligraphy-generator">
       <HandwritingToolLoader />
-      <section className="mt-8 rounded-[28px] border border-slate-200 bg-white p-5 shadow-card sm:p-6" aria-labelledby="calligraphy-practice">
+      <section className="mt-8 border-t border-slate-200 pt-8" aria-labelledby="calligraphy-practice">
         <h2 id="calligraphy-practice" className="text-2xl font-semibold text-slate-950">Calligraphy-style, honestly labelled</h2>
         <p className="mt-3 leading-7 text-slate-600">
           This tool renders your typed text in calligraphic handwriting styles using the site&apos;s
