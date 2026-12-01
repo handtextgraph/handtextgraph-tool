@@ -39,16 +39,16 @@ export default function Page() {
         rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Gochi+Hand&family=Homemade+Apple&family=Sacramento&display=swap"
       />
-      <section className="mx-auto mt-10 max-w-6xl rounded-[32px] border border-slate-200 bg-white p-7 shadow-card lg:p-10">
+      <section className="mx-auto mt-10 max-w-6xl">
         <h2 className="text-2xl font-semibold text-slate-950">The 11 fonts — see them and get the file</h2>
         <p className="mt-3 max-w-3xl leading-7 text-slate-600">
           Each font below is shown in its own style. Seven of them are in the previewer above — type your own words
           there to try them. The other four are not in the previewer, so use their Google Fonts specimen pages to try
           them. This site hosts no font files: every download is a link to that font&apos;s official Google Fonts page.
         </p>
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
+        <div className="mt-6 divide-y divide-slate-200 border-y border-slate-200">
           {specimenFonts.map((font) => (
-            <div key={font.name} className="rounded-3xl border border-slate-200 bg-slate-50 p-5">
+            <div key={font.name} className="py-6 first:pt-0 last:pb-0">
               <p className="text-2xl leading-snug text-slate-900" style={{ fontFamily: font.family }}>
                 The quick brown fox jumps over the lazy dog
               </p>
