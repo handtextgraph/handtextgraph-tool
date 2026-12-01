@@ -6,8 +6,11 @@ import { defaultSocialImage } from "@/lib/seo";
 import { siteAuthor } from "@/lib/author";
 import { absoluteUrl, siteConfig } from "@/lib/site-config";
 import { BrandMark, SiteHeader } from "@/components/SiteHeader";
+import { PageWithSidebar } from "@/components/PageWithSidebar";
+import { SiteSidebar } from "@/components/SiteSidebar";
 import { CookieConsent } from "@/components/CookieConsent";
 import { CookieSettingsButton } from "@/components/CookieSettingsButton";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import "./globals.css";
 
 const dmSans = DM_Sans({
@@ -149,25 +152,18 @@ export default function RootLayout({
         
       </head>
       <body className={`${dmSans.variable} ${kalam.variable} ${notoNastaliqUrdu.variable} ${manrope.variable} overflow-x-hidden bg-brand-paper text-brand-ink antialiased`}>
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`}
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${googleAnalyticsId}');
-          `}
-        </Script>
+        {/* Google Analytics is consent-gated: GoogleAnalytics injects
+            gtag.js only after the user accepts cookies (stored choice
+            "accepted", or the Accept click). It never loads on Reject or
+            before a choice. AdSense below stays unconditional, as before. */}
+        <GoogleAnalytics measurementId={googleAnalyticsId} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }} />
         <div className="min-h-screen">
           <div className="public-site-header"><SiteHeader /></div>
-          {children}
+          <PageWithSidebar sidebar={<SiteSidebar />}>{children}</PageWithSidebar>
           <footer className="public-site-footer border-t border-platform-border bg-platform-navy text-white">
             <div className="mx-auto max-w-7xl px-4 py-14 text-sm text-slate-300 sm:px-6 lg:px-8">
-              <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4"><div><div className="inline-block rounded-2xl bg-white p-3"><BrandMark/></div><p className="mt-5 max-w-xs leading-7">A focused browser studio for handwriting, printable paper, classroom resources, drawings, and poster-sized ideas.</p></div>{footerGroups.map(group=><div key={group.heading}><h2 className="font-heading font-bold text-white">{group.heading}</h2><ul className="mt-4 space-y-2.5">{group.links.map(link=><li key={link.href}><Link href={link.href} className="transition hover:text-platform-amber focus:text-platform-amber">{link.label}</Link></li>)}</ul></div>)}</div>
+              <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4"><div><div className="inline-block rounded-2xl bg-white p-3"><BrandMark/></div><p className="mt-5 max-w-xs leading-7">A focused browser studio for handwriting, printable paper, classroom resources, drawings, and poster-sized ideas.</p></div>{footerGroups.map(group=><div key={group.heading}><h2 className="font-heading font-bold text-white">{group.heading}</h2><ul className="mt-4 space-y-2.5">{group.links.map(link=><li key={link.href}><Link href={link.href} className="transition hover:text-white focus:text-white">{link.label}</Link></li>)}</ul></div>)}</div>
               <div className="mt-10 flex flex-wrap items-center gap-4 border-t border-white/15 pt-6">
                 {footerLinks.map((link) => (
                   <Link key={link.href} href={link.href} className="transition hover:text-brand-blue">
