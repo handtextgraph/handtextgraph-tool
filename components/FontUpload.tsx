@@ -55,12 +55,12 @@ export function FontUploadControl({ onUploaded }: { onUploaded: (style: Handwrit
         </p>
       )}
       {lastUploadName && !error && !uploading && (
-        <p className="mt-2 text-xs font-semibold text-emerald-700">
+        <p className="mt-2 text-xs font-semibold text-blue-700">
           {lastUploadName} is ready and selected.
         </p>
       )}
       {error && (
-        <p className="mt-2 text-xs font-semibold text-rose-700" role="alert">
+        <p className="mt-2 text-xs font-semibold text-red-700" role="alert">
           {error}
         </p>
       )}

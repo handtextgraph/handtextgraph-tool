@@ -130,9 +130,9 @@ export function PdfTextImporter({ onTextExtracted }: { onTextExtracted: (text: s
         </div>
         <p className="mt-2 text-xs leading-5 text-slate-500">Use “all”, one page, a range such as 1-3, or a list such as 2,4,6. Up to {maxPdfSelectedPages} pages per extraction.</p>
       </div>}
-      {isWorking && <button type="button" onClick={() => void cancelExtraction()} className="mt-3 min-h-11 rounded-full border border-rose-200 bg-white px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-50">Cancel extraction</button>}
+      {isWorking && <button type="button" onClick={() => void cancelExtraction()} className="mt-3 min-h-11 rounded-full border border-red-200 bg-white px-4 py-2 text-sm font-semibold text-red-700 hover:bg-red-50">Cancel extraction</button>}
       {status && <p className="mt-3 text-sm font-semibold text-brand-blue" role="status" aria-live="polite">{status}</p>}
-      {error && <p className="mt-3 text-sm font-semibold leading-6 text-rose-700" role="alert">{error}</p>}
+      {error && <p className="mt-3 text-sm font-semibold leading-6 text-red-700" role="alert">{error}</p>}
       <p className="mt-3 text-xs leading-5 text-slate-600">Your PDF is processed in your browser and is not uploaded to our server. Scanned PDFs need OCR, which is not currently available.</p>
     </section>
   );

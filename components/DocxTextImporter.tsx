@@ -97,7 +97,7 @@ export function DocxTextImporter({ onTextExtracted }: { onTextExtracted: (text: 
         </div>
       )}
       {status && <p className="mt-3 text-sm font-semibold text-brand-blue" role="status" aria-live="polite">{status}</p>}
-      {error && <p className="mt-3 text-sm font-semibold leading-6 text-rose-700" role="alert">{error}</p>}
+      {error && <p className="mt-3 text-sm font-semibold leading-6 text-red-700" role="alert">{error}</p>}
       <p className="mt-3 text-xs leading-5 text-slate-600">Your document is processed in this browser and is not uploaded to our server. Legacy .doc files are not supported.</p>
     </section>
   );
