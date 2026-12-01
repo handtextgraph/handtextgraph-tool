@@ -119,7 +119,7 @@ export function EngineeringPaperGuideBody() {
         through the{" "}
         <Link
           href="/tools/engineering-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Engineering Paper Generator
         </Link>{" "}
@@ -284,7 +284,7 @@ export function EngineeringPaperGuideBody() {
         Open the{" "}
         <Link
           href="/tools/engineering-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Engineering Paper Generator
         </Link>
@@ -412,14 +412,14 @@ export function EngineeringPaperGuideBody() {
         more than you need. Use the{" "}
         <Link
           href="/tools/graph-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           graph paper generator
         </Link>
         , which prints one even square grid, and read the{" "}
         <Link
           href="/guides/graph-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           graph paper guide
         </Link>{" "}
@@ -433,7 +433,7 @@ export function EngineeringPaperGuideBody() {
         use the{" "}
         <Link
           href="/guides/isometric-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           isometric paper guide
         </Link>
@@ -442,7 +442,7 @@ export function EngineeringPaperGuideBody() {
         decay curve or a frequency response, the{" "}
         <Link
           href="/guides/semi-log-log-log-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           semi-log and log-log paper guide
         </Link>{" "}
@@ -450,7 +450,7 @@ export function EngineeringPaperGuideBody() {
         points against two axes, the{" "}
         <Link
           href="/tools/coordinate-plane-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           coordinate plane generator
         </Link>{" "}
@@ -458,14 +458,14 @@ export function EngineeringPaperGuideBody() {
         calculating, the{" "}
         <Link
           href="/guides/lined-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper guide
         </Link>{" "}
         covers ruled paper, and the{" "}
         <Link
           href="/guides/cornell-notes"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Cornell notes guide
         </Link>{" "}

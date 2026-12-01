@@ -75,7 +75,7 @@ export function SudokuGuideBody() {
         This guide walks through the{" "}
         <Link
           href="/sudoku-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Sudoku generator
         </Link>{" "}
@@ -227,7 +227,7 @@ export function SudokuGuideBody() {
         building a puzzle set for a classroom or a rainy afternoon, the{" "}
         <Link
           href="/guides/word-search-maker"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           word search maker guide
         </Link>{" "}
@@ -236,14 +236,14 @@ export function SudokuGuideBody() {
         The{" "}
         <Link
           href="/word-scramble-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Word Scramble Generator
         </Link>{" "}
         turns words into jumbled puzzles to unscramble, and the{" "}
         <Link
           href="/sentence-scramble-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Sentence Scramble Generator
         </Link>{" "}

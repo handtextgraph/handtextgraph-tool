@@ -89,7 +89,7 @@ export function HandwritingToTextReverseGuideBody() {
         What the{" "}
         <Link
           href="/handwriting-to-text"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Handwriting to Text tool
         </Link>{" "}
@@ -153,7 +153,7 @@ export function HandwritingToTextReverseGuideBody() {
         Open the{" "}
         <Link
           href="/handwriting-to-text"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Handwriting to Text tool
         </Link>{" "}
@@ -363,7 +363,7 @@ export function HandwritingToTextReverseGuideBody() {
         the editing box on the{" "}
         <Link
           href="/handwriting-to-text"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Handwriting to Text tool
         </Link>
@@ -406,14 +406,14 @@ export function HandwritingToTextReverseGuideBody() {
         cleaned text to the{" "}
         <Link
           href="/tools/text-to-handwriting-pdf"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           PDF to handwriting tool
         </Link>{" "}
         or the{" "}
         <Link
           href="/#studio"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           main handwriting studio
         </Link>
@@ -455,7 +455,7 @@ export function HandwritingToTextReverseGuideBody() {
         typed text into handwriting. The{" "}
         <Link
           href="/guides/text-to-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           text to handwriting guide
         </Link>{" "}
@@ -464,14 +464,14 @@ export function HandwritingToTextReverseGuideBody() {
         handwritten-style page. The{" "}
         <Link
           href="/tools/text-to-handwriting-pdf"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           PDF to handwriting tool
         </Link>{" "}
         does the same job as a PDF, and the{" "}
         <Link
           href="/tools/word-to-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Word to handwriting tool
         </Link>{" "}

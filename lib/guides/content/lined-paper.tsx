@@ -94,7 +94,7 @@ export function LinedPaperGuideBody() {
         out of the way of the words. This guide walks through the{" "}
         <Link
           href="/tools/lined-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Lined Paper Generator
         </Link>{" "}
@@ -309,7 +309,7 @@ export function LinedPaperGuideBody() {
         use the{" "}
         <Link
           href="/tools/handwriting-practice-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           handwriting practice paper generator
         </Link>
@@ -317,7 +317,7 @@ export function LinedPaperGuideBody() {
         page draws plain rules only, and the{" "}
         <Link
           href="/guides/handwriting-practice"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           handwriting practice guide
         </Link>{" "}
@@ -325,14 +325,14 @@ export function LinedPaperGuideBody() {
         column and a summary box, use the{" "}
         <Link
           href="/tools/cornell-notes-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Cornell notes generator
         </Link>
         , and the{" "}
         <Link
           href="/guides/cornell-notes"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Cornell notes guide
         </Link>{" "}
@@ -340,14 +340,14 @@ export function LinedPaperGuideBody() {
         maths, use the{" "}
         <Link
           href="/tools/graph-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           graph paper generator
         </Link>
         , which draws a square grid instead of rules, and the{" "}
         <Link
           href="/guides/graph-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           graph paper guide
         </Link>{" "}
@@ -355,7 +355,7 @@ export function LinedPaperGuideBody() {
         the{" "}
         <Link
           href="/tools/seyes-ruled-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Seyes ruled paper generator
         </Link>

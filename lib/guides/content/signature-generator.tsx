@@ -66,7 +66,7 @@ export function SignatureGeneratorGuideBody() {
         stylus. This guide covers both, because the{" "}
         <Link
           href="/signature-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           signature generator
         </Link>{" "}
@@ -161,7 +161,7 @@ export function SignatureGeneratorGuideBody() {
           For a full handwritten page to go with it, the{" "}
           <Link
             href="/guides/text-to-handwriting"
-            className="font-bold text-brand-teal hover:underline"
+            className="font-bold text-brand-blue hover:underline"
           >
             text to handwriting guide
           </Link>{" "}
@@ -178,7 +178,7 @@ export function SignatureGeneratorGuideBody() {
           The{" "}
           <Link
             href="/handwriting-font"
-            className="font-bold text-brand-teal hover:underline"
+            className="font-bold text-brand-blue hover:underline"
           >
             handwriting font previewer
           </Link>{" "}
@@ -220,7 +220,7 @@ export function SignatureGeneratorGuideBody() {
           personal brand. The{" "}
           <Link
             href="/cursive-text-generator"
-            className="font-bold text-brand-teal hover:underline"
+            className="font-bold text-brand-blue hover:underline"
           >
             cursive text generator
           </Link>{" "}
@@ -232,7 +232,7 @@ export function SignatureGeneratorGuideBody() {
           For a wedding card or a certificate, the{" "}
           <Link
             href="/calligraphy-generator"
-            className="font-bold text-brand-teal hover:underline"
+            className="font-bold text-brand-blue hover:underline"
           >
             calligraphy generator
           </Link>{" "}

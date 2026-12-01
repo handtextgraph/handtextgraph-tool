@@ -76,7 +76,7 @@ export function WordSearchMakerGuideBody() {
         a ready-made one. This guide walks through the{" "}
         <Link
           href="/word-search-maker"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           word search maker
         </Link>{" "}
@@ -213,7 +213,7 @@ export function WordSearchMakerGuideBody() {
         One word list can feed more than one puzzle. The{" "}
         <Link
           href="/word-scramble-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           word scramble generator
         </Link>{" "}
@@ -222,14 +222,14 @@ export function WordSearchMakerGuideBody() {
         activity for the same lesson. The{" "}
         <Link
           href="/sentence-scramble-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           sentence scramble generator
         </Link>{" "}
         works the same way with whole sentences, and the{" "}
         <Link
           href="/sudoku-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Sudoku generator
         </Link>{" "}
@@ -237,14 +237,14 @@ export function WordSearchMakerGuideBody() {
         early. For a full set of classroom printables, the{" "}
         <Link
           href="/printable-worksheets"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           printable worksheets
         </Link>{" "}
         page gathers the puzzle and paper tools in one place, and the{" "}
         <Link
           href="/guides/text-to-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           text to handwriting guide
         </Link>{" "}

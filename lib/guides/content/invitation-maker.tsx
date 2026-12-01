@@ -73,7 +73,7 @@ export function InvitationMakerGuideBody() {
         a blank page. This guide walks through the{" "}
         <Link
           href="/invitation-maker"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           invitation maker
         </Link>{" "}
@@ -215,7 +215,7 @@ export function InvitationMakerGuideBody() {
         only thing you make. The{" "}
         <Link
           href="/guides/word-search-maker"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           word search maker guide
         </Link>{" "}
@@ -223,7 +223,7 @@ export function InvitationMakerGuideBody() {
         words into a puzzle to hand out at the party, and the{" "}
         <Link
           href="/guides/text-to-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           text to handwriting guide
         </Link>{" "}
@@ -234,7 +234,7 @@ export function InvitationMakerGuideBody() {
         sign-off on the thank-you notes, the{" "}
         <Link
           href="/guides/signature-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           signature generator guide
         </Link>{" "}
@@ -242,7 +242,7 @@ export function InvitationMakerGuideBody() {
         And if you are printing a whole set of party pieces, the{" "}
         <Link
           href="/printable-worksheets"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           printable worksheets
         </Link>{" "}

@@ -81,7 +81,7 @@ export function HandwritingPracticeGuideBody() {
         This guide walks through the{" "}
         <Link
           href="/tools/handwriting-practice-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Handwriting Practice Paper Generator
         </Link>{" "}
@@ -275,7 +275,7 @@ export function HandwritingPracticeGuideBody() {
         journey. For the step before it, the{" "}
         <Link
           href="/tools/handwriting-worksheet-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           handwriting worksheet generator
         </Link>{" "}
@@ -287,7 +287,7 @@ export function HandwritingPracticeGuideBody() {
         the step after it, the{" "}
         <Link
           href="/guides/text-to-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           text to handwriting guide
         </Link>{" "}
@@ -297,7 +297,7 @@ export function HandwritingPracticeGuideBody() {
         the midline at all, the{" "}
         <Link
           href="/tools/lined-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper generator
         </Link>{" "}
