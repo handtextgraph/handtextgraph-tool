@@ -98,7 +98,7 @@ export function IsometricPaperGuideBody() {
         This guide walks through the{" "}
         <Link
           href="/tools/isometric-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Isometric Paper Generator
         </Link>{" "}
@@ -231,7 +231,7 @@ export function IsometricPaperGuideBody() {
         Open the{" "}
         <Link
           href="/tools/isometric-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Isometric Paper Generator
         </Link>
@@ -254,7 +254,7 @@ export function IsometricPaperGuideBody() {
         needs bold divisions every five or ten units, use the{" "}
         <Link
           href="/tools/engineering-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           engineering paper generator
         </Link>{" "}
@@ -290,7 +290,7 @@ export function IsometricPaperGuideBody() {
         the accent colour draws the decade lines — see the{" "}
         <Link
           href="/guides/semi-log-log-log-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           semi-log and log-log paper guide
         </Link>{" "}
@@ -370,14 +370,14 @@ export function IsometricPaperGuideBody() {
         measure — isometric paper is the wrong tool. Use the{" "}
         <Link
           href="/tools/graph-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           graph paper generator
         </Link>
         , which prints one even square grid, and read the{" "}
         <Link
           href="/guides/graph-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           graph paper guide
         </Link>{" "}
@@ -390,7 +390,7 @@ export function IsometricPaperGuideBody() {
         triangular charts — use the{" "}
         <Link
           href="/tools/triangle-grid-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           triangle grid generator
         </Link>
@@ -399,7 +399,7 @@ export function IsometricPaperGuideBody() {
         maps, game boards, and chemistry diagrams, the{" "}
         <Link
           href="/tools/hexagonal-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           hexagonal paper generator
         </Link>{" "}
@@ -407,21 +407,21 @@ export function IsometricPaperGuideBody() {
         that need bold lines every five or ten squares, use the{" "}
         <Link
           href="/tools/engineering-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           engineering paper generator
         </Link>
         . For writing rather than drawing, the{" "}
         <Link
           href="/guides/lined-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper guide
         </Link>{" "}
         covers ruled paper, and the{" "}
         <Link
           href="/guides/cornell-notes"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Cornell notes guide
         </Link>{" "}

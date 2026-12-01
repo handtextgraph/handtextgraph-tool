@@ -44,7 +44,7 @@ export default function ToolsPage() {
           <section id={category.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")} key={category} className={`${index ? "mt-20 " : ""}scroll-mt-28`} aria-labelledby={`tool-category-${index}`}>
             <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr]">
               <div>
-                <Eyebrow tone="amber">{category}</Eyebrow>
+                <Eyebrow>{category}</Eyebrow>
                 <h2 id={`tool-category-${index}`} className="mt-3 font-heading text-3xl font-bold text-platform-navy">
                   {toolCategoryIntros[category]}
                 </h2>

@@ -73,7 +73,7 @@ export function AssignmentMakerGuideBody() {
         the same every time. This guide walks through the{" "}
         <Link
           href="/assignment-maker"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           assignment maker
         </Link>{" "}
@@ -90,7 +90,7 @@ export function AssignmentMakerGuideBody() {
         the{" "}
         <Link
           href="/guides/text-to-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           text to handwriting guide
         </Link>{" "}
@@ -239,7 +239,7 @@ export function AssignmentMakerGuideBody() {
         students who read handwriting more easily than print — the{" "}
         <Link
           href="/guides/text-to-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           text to handwriting guide
         </Link>{" "}
@@ -248,7 +248,7 @@ export function AssignmentMakerGuideBody() {
         the assignment, the{" "}
         <Link
           href="/guides/word-search-maker"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           word search maker guide
         </Link>{" "}
@@ -256,7 +256,7 @@ export function AssignmentMakerGuideBody() {
         words — a good revision warm-up for the same topic. And the{" "}
         <Link
           href="/printable-worksheets"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           printable worksheets
         </Link>{" "}

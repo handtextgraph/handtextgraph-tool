@@ -88,7 +88,7 @@ export function CornellNotesGuideBody() {
         This guide walks through the{" "}
         <Link
           href="/tools/cornell-notes-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Cornell Notes Generator
         </Link>{" "}
@@ -318,7 +318,7 @@ export function CornellNotesGuideBody() {
         longer needs the cue column at all, the{" "}
         <Link
           href="/tools/lined-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper generator
         </Link>{" "}
@@ -327,14 +327,14 @@ export function CornellNotesGuideBody() {
         need help with letter heights, the{" "}
         <Link
           href="/tools/handwriting-practice-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           handwriting practice paper generator
         </Link>{" "}
         builds three-line rows with a dashed midline, and the{" "}
         <Link
           href="/guides/handwriting-practice"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           handwriting practice guide
         </Link>{" "}

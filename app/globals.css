@@ -4,21 +4,22 @@
 
 :root {
   color-scheme: light;
-  --platform-navy: #102a43;
-  --platform-teal: #167d8d;
-  --platform-ice: #f3f7fb;
-  --platform-amber: #f0b77b;
+  /* Black / white / blue scheme (2026-12-02). Blue #2563EB is the single
+     accent; legacy var names kept, values redefined (see tailwind.config.ts). */
+  --platform-navy: #111827;
+  --platform-blue: #2563eb;
+  --platform-ice: #f8fafc;
   --platform-white: #ffffff;
   --platform-slate: #64748b;
-  --platform-border: #d9e2ec;
-  --platform-focus: #167d8d;
-  --color-paper: #fffdf7;
-  --color-cream: #fff6e9;
-  --color-coral: #f26b5b;
-  --color-teal: #218c82;
-  --color-ink: #17324d;
-  --color-copy: #455a6b;
-  --color-border: #e8e3da;
+  --platform-border: #e5e7eb;
+  --platform-focus: #2563eb;
+  --color-paper: #ffffff;
+  --color-cream: #f8fafc;
+  --color-coral: #2563eb;
+  --color-teal: #2563eb;
+  --color-ink: #111827;
+  --color-copy: #4b5563;
+  --color-border: #e5e7eb;
 }
 
 html {
@@ -77,10 +78,10 @@ h1, h2, h3, h4, h5, h6, .font-heading { font-family: var(--font-heading), var(--
   @apply h-2 w-full cursor-pointer appearance-none rounded-full bg-slate-200 accent-brand-blue;
 }
 
-.page-preview { background: #f4f1ea; }
+.page-preview { background: #f8fafc; }
 
 .studio-shell .handwriting-workspace { border: 0; }
-.studio-shell .preview-panel { background: #f4f1ea; }
+.studio-shell .preview-panel { background: #f8fafc; }
 
 @media (prefers-reduced-motion: reduce) {
   html {

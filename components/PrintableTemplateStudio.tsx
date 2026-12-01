@@ -121,14 +121,14 @@ export function PrintableTemplateStudio() {
             </div>
 
             {preset.practice ? (
-              <fieldset className="mt-6 rounded-2xl border border-emerald-100 bg-emerald-50 p-4">
+              <fieldset className="mt-6 rounded-2xl border border-blue-100 bg-blue-50 p-4">
                 <legend className="px-1 font-semibold text-slate-950">Practice sheet</legend>
                 <label className="input-label mt-2" htmlFor="practiceText">Short practice text</label>
                 <input id="practiceText" className="text-input" maxLength={120} value={normalized.practiceText} onChange={(event) => update("practiceText", event.target.value)} placeholder="Letters, a name, words, or a short sentence" />
                 <p className="mt-2 text-xs text-slate-600">{normalized.practiceText.length}/120 characters. Text stays in this browser.</p>
                 <div className="mt-4 grid grid-cols-3 gap-2" role="group" aria-label="Practice mode">
                   {(["blank", "trace", "copy"] as PracticeMode[]).map((mode) => (
-                    <button key={mode} type="button" aria-pressed={normalized.practiceMode === mode} onClick={() => setPracticeMode(mode)} className={`min-h-11 rounded-xl border px-3 py-2 text-sm font-semibold capitalize ${normalized.practiceMode === mode ? "border-brand-green bg-white text-slate-950" : "border-emerald-200 text-slate-600"}`}>{mode}</button>
+                    <button key={mode} type="button" aria-pressed={normalized.practiceMode === mode} onClick={() => setPracticeMode(mode)} className={`min-h-11 rounded-xl border px-3 py-2 text-sm font-semibold capitalize ${normalized.practiceMode === mode ? "border-brand-blue bg-white text-slate-950" : "border-blue-200 text-slate-600"}`}>{mode}</button>
                   ))}
                 </div>
                 <p className="mt-3 text-sm leading-6 text-slate-600">Blank prints guided rows. Trace repeats a light model with blank rows following. Copy shows the model once with practice rows below.</p>

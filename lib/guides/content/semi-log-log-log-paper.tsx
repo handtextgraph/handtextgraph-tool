@@ -117,14 +117,14 @@ export function SemiLogLogLogPaperGuideBody() {
         purpose. This guide walks through the{" "}
         <Link
           href="/tools/semi-log-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Semi-Log Paper Generator
         </Link>{" "}
         and the{" "}
         <Link
           href="/tools/log-log-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Log-Log Paper Generator
         </Link>{" "}
@@ -237,14 +237,14 @@ export function SemiLogLogLogPaperGuideBody() {
         Start with the right tool: the{" "}
         <Link
           href="/tools/semi-log-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Semi-Log Paper Generator
         </Link>{" "}
         when one quantity spans several magnitudes, the{" "}
         <Link
           href="/tools/log-log-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Log-Log Paper Generator
         </Link>{" "}
@@ -336,14 +336,14 @@ export function SemiLogLogLogPaperGuideBody() {
         If neither quantity spans several magnitudes — a bar chart, a straight-line graph, a shape to measure — use the{" "}
         <Link
           href="/tools/graph-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           graph paper generator
         </Link>
         , which prints one even grid, and read the{" "}
         <Link
           href="/guides/graph-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           graph paper guide
         </Link>{" "}
@@ -354,7 +354,7 @@ export function SemiLogLogLogPaperGuideBody() {
         For coordinates with numbered axes and quadrants, use the{" "}
         <Link
           href="/tools/coordinate-plane-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           coordinate plane generator
         </Link>
@@ -363,21 +363,21 @@ export function SemiLogLogLogPaperGuideBody() {
         squares, use the{" "}
         <Link
           href="/tools/engineering-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           engineering paper generator
         </Link>
         , which draws minor, major, and bold divisions. For writing rather than plotting, the{" "}
         <Link
           href="/tools/lined-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper generator
         </Link>{" "}
         makes plain ruled paper — the{" "}
         <Link
           href="/guides/lined-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper guide
         </Link>{" "}

@@ -56,7 +56,7 @@ export function HandwritingFontTool() {
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
-    ctx.fillStyle = "#fffdf7";
+    ctx.fillStyle = "#ffffff";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = color;
     ctx.textAlign = "left";
@@ -126,7 +126,7 @@ export function HandwritingFontTool() {
         <div className={panel}>
           <h2 className="text-xl font-semibold">Live font preview</h2>
           <p className="mt-1 text-sm text-slate-500">Rendered in {selected.label}. The download is an image of this preview, not a font file.</p>
-          <div className="mt-4 min-h-[220px] rounded-2xl border bg-[#fffdf7] p-6">
+          <div className="mt-4 min-h-[220px] rounded-2xl border bg-[#ffffff] p-6">
             <p className="break-words leading-snug text-slate-900" style={{ fontFamily: font, fontSize: `${size}px`, color }}>
               {text || "—"}
             </p>
@@ -139,14 +139,14 @@ export function HandwritingFontTool() {
               </button>
             ))}
           </div>
-          <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4">
+          <div className="mt-6 border-t border-slate-200 pt-5">
             <h3 className="font-semibold text-slate-950">Get the Kalam font file</h3>
             <p className="mt-2 text-sm leading-6 text-slate-600">
               Kalam is published by Indian Type Foundry under the SIL Open Font License (OFL 1.1), which
               allows free use and redistribution. Download it from its official page — this site does not
               host font files.
             </p>
-            <a className="mt-3 inline-flex min-h-11 items-center rounded-full bg-brand-blue px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700" href="https://fonts.google.com/specimen/Kalam" target="_blank" rel="noopener noreferrer">
+            <a className="mt-3 inline-block text-sm font-semibold text-brand-blue hover:underline" href="https://fonts.google.com/specimen/Kalam" target="_blank" rel="noopener noreferrer">
               Kalam on Google Fonts
             </a>
             <p className="mt-3 text-sm leading-6 text-slate-500">

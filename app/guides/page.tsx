@@ -39,15 +39,15 @@ export default function GuidesPage() {
   const guides = getPublishedGuides();
   return (
     <main className="bg-brand-paper text-brand-ink">
-      <section className="border-b border-[#E8E3DA]">
+      <section className="border-b border-[#E5E7EB]">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-          <p className="text-xs font-extrabold uppercase tracking-[.24em] text-brand-teal">
+          <p className="text-xs font-extrabold uppercase tracking-[.24em] text-brand-blue">
             Guides
           </p>
           <h1 className="mt-4 max-w-3xl font-heading text-4xl font-extrabold leading-tight tracking-[-.04em] sm:text-5xl">
             Learn the studio, one guide at a time.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-[#455A6B]">
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-[#4B5563]">
             Short, practical how-tos for the HandTextGraph tools — what each
             one really does, the steps to use it, and the tips that keep the
             result looking right. New guides arrive regularly.
@@ -57,20 +57,20 @@ export default function GuidesPage() {
 
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
         {guides.length === 0 ? (
-          <p className="text-lg leading-8 text-[#455A6B]">
+          <p className="text-lg leading-8 text-[#4B5563]">
             The first guide is on its way — check back soon.
           </p>
         ) : (
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="divide-y divide-[#E5E7EB] border-y border-[#E5E7EB]">
             {guides.map((guide) => (
               <article
                 key={guide.slug}
-                className="flex flex-col overflow-hidden rounded-3xl border border-[#BFDAD4] bg-white shadow-sm"
+                className="flex gap-5 py-7 first:pt-0 last:pb-0 sm:gap-6"
               >
                 <Link
                   href={`/guides/${guide.slug}`}
                   aria-label={guide.title}
-                  className="block"
+                  className="hidden w-32 shrink-0 sm:block"
                 >
                   <Image
                     src={guide.image}
@@ -80,22 +80,22 @@ export default function GuidesPage() {
                     className="h-auto w-full"
                   />
                 </Link>
-                <div className="flex flex-1 flex-col p-6 sm:p-7">
-                  <p className="text-xs font-extrabold uppercase tracking-[.18em] text-brand-coral">
+                <div className="min-w-0 flex-1">
+                  <p className="text-xs font-extrabold uppercase tracking-[.18em] text-brand-blue">
                     {guide.targetKeyword}
                   </p>
-                  <h2 className="mt-3 font-heading text-2xl font-extrabold leading-snug text-brand-ink">
+                  <h2 className="mt-2 font-heading text-2xl font-extrabold leading-snug text-brand-ink">
                     <Link
                       href={`/guides/${guide.slug}`}
-                      className="hover:text-brand-coral"
+                      className="hover:text-brand-blue"
                     >
                       {guide.title}
                     </Link>
                   </h2>
-                  <p className="mt-2 flex-1 leading-7 text-[#455A6B]">
+                  <p className="mt-2 leading-7 text-[#4B5563]">
                     {guide.description}
                   </p>
-                  <p className="mt-4 text-sm font-semibold text-[#71808D]">
+                  <p className="mt-3 text-sm font-semibold text-[#6B7280]">
                     {guide.datePublished
                       ? formatDate(guide.datePublished)
                       : null}
@@ -104,7 +104,7 @@ export default function GuidesPage() {
                   </p>
                   <Link
                     href={`/guides/${guide.slug}`}
-                    className="mt-5 inline-flex items-center gap-2 font-extrabold text-brand-teal hover:underline"
+                    className="mt-3 inline-flex items-center gap-2 font-extrabold text-brand-blue hover:underline"
                   >
                     Read more <span aria-hidden="true">→</span>
                   </Link>
@@ -114,17 +114,17 @@ export default function GuidesPage() {
           </div>
         )}
 
-        <div className="mt-14 rounded-3xl border border-[#D9D5CC] bg-white p-6 shadow-sm sm:p-8">
+        <div className="mt-14 border-t border-[#E5E7EB] pt-10">
           <h2 className="font-heading text-2xl font-extrabold text-brand-ink">
             Prefer to skip the reading?
           </h2>
-          <p className="mt-2 max-w-2xl leading-7 text-[#455A6B]">
+          <p className="mt-2 max-w-2xl leading-7 text-[#4B5563]">
             Every guide is built around a free tool that runs in your
             browser. Open the studio and try it while you read.
           </p>
           <Link
             href="/#studio"
-            className="mt-5 inline-flex min-h-11 items-center rounded-xl bg-brand-coral px-5 py-3 font-extrabold text-white hover:bg-[#DC5145]"
+            className="mt-5 inline-flex min-h-11 items-center rounded-xl bg-brand-blue px-5 py-3 font-extrabold text-white hover:bg-[#1D4ED8]"
           >
             Open the handwriting studio →
           </Link>

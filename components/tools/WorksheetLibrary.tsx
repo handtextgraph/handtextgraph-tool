@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const card = "rounded-[28px] border border-slate-200 bg-white p-5 shadow-card sm:p-6";
+const card = "border-t border-slate-200 pt-5";
 const linkClass = "font-semibold text-brand-blue hover:underline";
 
 type LibraryItem = { name: string; href: string; description: string };
@@ -65,7 +65,7 @@ export function WorksheetLibrary() {
           <section key={section.heading} aria-labelledby={section.heading}>
             <h2 id={section.heading} className="text-2xl font-semibold text-slate-950">{section.heading}</h2>
             <p className="mt-2 leading-7 text-slate-600">{section.intro}</p>
-            <div className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-5 space-y-6">
               {section.items.map((item) => (
                 <article key={item.href} className={card}>
                   <h3 className="text-lg font-semibold text-slate-950">

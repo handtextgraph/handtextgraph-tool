@@ -158,7 +158,7 @@ const settingPresets: Array<{
   {
     label: "Class Notes",
     icon: "note",
-    className: "bg-emerald-600 text-white shadow-paper hover:bg-emerald-700",
+    className: "bg-brand-blue text-white shadow-paper hover:bg-blue-700",
     settings: {
       styleId: "clean-notes",
       pageType: "lined",
@@ -192,7 +192,7 @@ const settingPresets: Array<{
   {
     label: "Practice Sheet",
     icon: "check",
-    className: "bg-indigo-600 text-white shadow-paper hover:bg-indigo-700",
+    className: "bg-brand-blue text-white shadow-paper hover:bg-blue-700",
     settings: {
       styleId: "practice-sheet",
       pageType: "blank",
@@ -209,7 +209,7 @@ const settingPresets: Array<{
   {
     label: "Neat Notebook",
     icon: "book",
-    className: "bg-cyan-700 text-white shadow-paper hover:bg-cyan-800",
+    className: "bg-brand-blue text-white shadow-paper hover:bg-blue-700",
     settings: {
       styleId: "neat-margin",
       pageType: "lined",
@@ -226,7 +226,7 @@ const settingPresets: Array<{
   {
     label: "Revision Notes",
     icon: "book",
-    className: "bg-violet-700 text-white shadow-paper hover:bg-violet-800",
+    className: "bg-brand-blue text-white shadow-paper hover:bg-blue-700",
     settings: {
       styleId: "clean-notes",
       pageType: "lined",
@@ -778,7 +778,7 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
             words, and use low or medium PDF quality on memory-limited phones.
           </p>
           {(largeDocument || manyPages) && (
-            <p className="mt-2 font-semibold text-amber-800" role="status">
+            <p className="mt-2 font-semibold text-slate-700" role="status">
               {manyPages
                 ? `This document currently uses ${pages.length} pages. Large exports may take longer and use more memory.`
                 : "This is a large document. Preview and export may take longer; splitting it into sections can improve reliability."}
@@ -786,9 +786,9 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
           )}
         </div>
 
-        <details className="mt-4 rounded-2xl border border-violet-100 bg-violet-50 px-4 py-3">
+        <details className="mt-4 rounded-2xl border border-blue-100 bg-blue-50 px-4 py-3">
           <summary className="cursor-pointer text-sm font-semibold text-slate-950">
-            Math lines with <code className="rounded bg-violet-100 px-1">$$</code>
+            Math lines with <code className="rounded bg-blue-100 px-1">$$</code>
             <span className="ml-2 text-sm font-normal text-slate-500">
               Centered display lines for formulas.
             </span>
@@ -796,16 +796,16 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
           <div className="mt-2 space-y-2 text-sm leading-6 text-slate-700">
             <p>
               Wrap any formula in double dollar signs, like{" "}
-              <code className="rounded bg-violet-100 px-1">$$x^2 + 2x + 1 = 0$$</code>, and it becomes
+              <code className="rounded bg-blue-100 px-1">$$x^2 + 2x + 1 = 0$$</code>, and it becomes
               a centered display line with roomy spacing — handy for worksheets and revision notes. You
-              can mix math with normal text: the <code className="rounded bg-violet-100 px-1">$$...$$</code>{" "}
+              can mix math with normal text: the <code className="rounded bg-blue-100 px-1">$$...$$</code>{" "}
               part gets its own line wherever it appears in a paragraph.
             </p>
             <p>
               Math lines are drawn in your handwriting font; this is not typeset LaTeX, so fractions,
               square roots, and stacked symbols will not render as textbook notation — write them in
-              plain text (for example <code className="rounded bg-violet-100 px-1">(a+b)/2</code> or{" "}
-              <code className="rounded bg-violet-100 px-1">sqrt(x)</code>). Very long formulas shrink to
+              plain text (for example <code className="rounded bg-blue-100 px-1">(a+b)/2</code> or{" "}
+              <code className="rounded bg-blue-100 px-1">sqrt(x)</code>). Very long formulas shrink to
               fit the page width. Math lines work with every paper type and are included in PNG, JPG,
               and PDF exports.
             </p>
@@ -813,13 +813,13 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
         </details>
 
         {renderError && (
-          <div className="mt-4 rounded-2xl border border-rose-200 bg-rose-50 px-4 py-4 text-sm leading-6 text-rose-800" role="alert">
+          <div className="mt-4 rounded-2xl border border-red-200 bg-red-50 px-4 py-4 text-sm leading-6 text-red-800" role="alert">
             <p>{renderError}</p>
             <div className="mt-3 flex flex-wrap gap-2">
-              <button type="button" onClick={() => setRenderAttempt((attempt) => attempt + 1)} className="inline-flex min-h-11 items-center rounded-full bg-rose-700 px-4 py-2 font-semibold text-white transition hover:bg-rose-800">
+              <button type="button" onClick={() => setRenderAttempt((attempt) => attempt + 1)} className="inline-flex min-h-11 items-center rounded-full bg-red-600 px-4 py-2 font-semibold text-white transition hover:bg-red-700">
                 Retry Preview
               </button>
-              <button type="button" onClick={() => { clearDraft(); setSettings(profileConfig.settings); }} className="inline-flex min-h-11 items-center rounded-full border border-rose-200 bg-white px-4 py-2 font-semibold text-rose-800 transition hover:bg-rose-100">
+              <button type="button" onClick={() => { clearDraft(); setSettings(profileConfig.settings); }} className="inline-flex min-h-11 items-center rounded-full border border-red-200 bg-white px-4 py-2 font-semibold text-red-800 transition hover:bg-red-100">
                 Reset Settings
               </button>
             </div>
@@ -854,7 +854,7 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
               ))}
             </div>
             {uploadedFontMissing && (
-              <p className="mt-2 text-xs font-semibold text-amber-700" role="status">
+              <p className="mt-2 text-xs font-semibold text-slate-700" role="status">
                 Your previously uploaded font is no longer available — uploaded fonts are kept for the
                 current session only. Upload it again to keep using it.
               </p>
@@ -895,11 +895,11 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
                   PNG, JPG, or WebP up to 8 MB. The image stays in this browser and is center-cropped to cover the page.
                 </p>
                 {customPaperName ? (
-                  <p className="mt-2 text-xs font-semibold text-emerald-700">Using {customPaperName}</p>
+                  <p className="mt-2 text-xs font-semibold text-blue-700">Using {customPaperName}</p>
                 ) : (
-                  <p className="mt-2 text-xs font-semibold text-amber-700">Upload the custom paper again after refreshing.</p>
+                  <p className="mt-2 text-xs font-semibold text-slate-700">Upload the custom paper again after refreshing.</p>
                 )}
-                {customPaperError && <p className="mt-2 text-xs font-semibold text-rose-700" role="alert">{customPaperError}</p>}
+                {customPaperError && <p className="mt-2 text-xs font-semibold text-red-700" role="alert">{customPaperError}</p>}
               </div>
             )}
           </div>
@@ -1243,7 +1243,7 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
             <div
               className={`mt-4 rounded-2xl border px-4 py-3 text-sm leading-6 ${
                 exportState.message.includes("failed") || exportState.message.includes("could not")
-                  ? "border-rose-200 bg-rose-50 text-rose-800"
+                  ? "border-red-200 bg-red-50 text-red-800"
                   : "border-blue-100 bg-blue-50 text-slate-700"
               }`}
               role={exportState.message.includes("failed") || exportState.message.includes("could not") ? "alert" : "status"}
@@ -1255,14 +1255,14 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
         </div>
       </div>
 
-      <div className="preview-panel page-preview relative self-start bg-[#f3f5f8] px-5 py-6 sm:px-7 lg:sticky lg:top-24 lg:min-h-[760px]">
+      <div className="preview-panel page-preview relative self-start bg-[#F8FAFC] px-5 py-6 sm:px-7 lg:sticky lg:top-24 lg:min-h-[760px]">
         {isRendering && <div className="absolute left-0 top-0 h-[3px] w-full animate-pulse bg-brand-blue" />}
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.24em] text-brand-green">Preview</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.24em] text-brand-blue">Preview</p>
             <h3 className="mt-2 text-2xl font-semibold text-slate-950">Real-time handwritten pages</h3>
           </div>
-          <div className="rounded-full bg-emerald-50 px-4 py-2 text-xs font-semibold text-brand-green">
+          <div className="rounded-full bg-blue-50 px-4 py-2 text-xs font-semibold text-brand-blue">
             {hasUserText ? "Live preview" : "Waiting for text"}
           </div>
           <div className="flex items-center gap-2" aria-label="Preview zoom controls">
@@ -1328,7 +1328,7 @@ function StylePreviewCard({
         <span className="block truncate text-xs font-semibold text-slate-950">
           {style.label}
           {badge && (
-            <span className="ml-1.5 rounded-full bg-violet-100 px-1.5 py-0.5 align-middle text-[10px] font-bold uppercase tracking-wide text-violet-700">
+            <span className="ml-1.5 rounded-full bg-blue-100 px-1.5 py-0.5 align-middle text-[10px] font-bold uppercase tracking-wide text-blue-700">
               {badge}
             </span>
           )}
@@ -1346,7 +1346,7 @@ function StylePreviewCard({
           onClick={onRemove}
           aria-label={`Remove the uploaded font ${style.label}`}
           title="Remove this uploaded font"
-          className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-slate-700 text-sm font-bold leading-none text-white shadow transition hover:bg-rose-700"
+          className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-slate-700 text-sm font-bold leading-none text-white shadow transition hover:bg-red-600"
         >
           ×
         </button>
@@ -1358,8 +1358,8 @@ function StylePreviewCard({
 function BlankPreviewPaper() {
   return (
     <div className="paper-frame mx-auto max-w-[570px] bg-white shadow-[0_18px_48px_rgba(15,23,42,0.16)] ring-1 ring-slate-300/70">
-      <div className="relative aspect-[1240/1754] overflow-hidden bg-[#fffdf4]">
-        <div className="absolute bottom-0 left-0 top-0 w-[11%] border-r-2 border-red-200/80" />
+      <div className="relative aspect-[1240/1754] overflow-hidden bg-[#ffffff]">
+        <div className="absolute bottom-0 left-0 top-0 w-[11%] border-r-2 border-blue-200/80" />
         <div className="absolute inset-x-0 top-[11%] space-y-[4.7%]">
           {Array.from({ length: 16 }).map((_, index) => (
             <div key={index} className="h-px bg-blue-200/70" />
@@ -1373,8 +1373,8 @@ function BlankPreviewPaper() {
 function StaticPreviewPaper() {
   return (
     <div className="paper-frame mx-auto max-w-[570px] bg-white shadow-[0_18px_48px_rgba(15,23,42,0.16)] ring-1 ring-slate-300/70">
-      <div className="relative aspect-[1240/1754] overflow-hidden bg-[#fffdf4]">
-        <div className="absolute bottom-0 left-0 top-0 w-[11%] border-r-2 border-red-200/80" />
+      <div className="relative aspect-[1240/1754] overflow-hidden bg-[#ffffff]">
+        <div className="absolute bottom-0 left-0 top-0 w-[11%] border-r-2 border-blue-200/80" />
         <div className="absolute inset-x-0 top-[11%] space-y-[4.7%]">
           {Array.from({ length: 16 }).map((_, index) => (
             <div key={index} className="h-px bg-blue-200/70" />

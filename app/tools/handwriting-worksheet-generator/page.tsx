@@ -136,7 +136,7 @@ const schemas = [
   },
 ];
 
-const cardClass = "rounded-[32px] border border-slate-200 bg-white p-7 shadow-card";
+const cardClass = "border-t border-slate-200 pt-7";
 
 export default async function HandwritingWorksheetGeneratorPage() {
   const cms=await publicToolContent("tools/handwriting-worksheet-generator");
@@ -155,11 +155,11 @@ export default async function HandwritingWorksheetGeneratorPage() {
         <CustomWorksheetBuilder />
       </section>
 
-      {cms?.hero_image_url&&<figure className="mx-auto max-w-6xl px-4 pb-10 sm:px-6 lg:px-8"><img src={cms.hero_image_url} alt={cms.hero_image_alt||cms.display_name} className="mx-auto max-h-[520px] rounded-3xl border bg-white object-contain shadow-sm"/></figure>}
-      {cms?.content_html&&<section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8"><article className="prose prose-slate max-w-none rounded-[32px] border border-slate-200 bg-white p-6 shadow-card sm:p-8" dangerouslySetInnerHTML={{__html:cms.content_html}}/></section>}
+      {cms?.hero_image_url&&<figure className="mx-auto max-w-6xl px-4 pb-10 sm:px-6 lg:px-8"><img src={cms.hero_image_url} alt={cms.hero_image_alt||cms.display_name} className="mx-auto max-h-[520px] object-contain"/></figure>}
+      {cms?.content_html&&<section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8"><article className="prose prose-slate max-w-none" dangerouslySetInnerHTML={{__html:cms.content_html}}/></section>}
 
       {!cms?.content_html&&<><section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-7 rounded-[32px] border border-slate-200 bg-white p-6 shadow-card lg:grid-cols-[0.9fr,1.1fr] lg:p-9">
+        <div className="grid items-center gap-7 border-t border-slate-200 pt-8 lg:grid-cols-[0.9fr,1.1fr]">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-blue">Current Output Example</p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950">What this focused tool creates</h2>
@@ -167,7 +167,7 @@ export default async function HandwritingWorksheetGeneratorPage() {
             <ul className="mt-5 space-y-3 text-sm font-semibold text-slate-700">
               {tool.benefits.map((benefit) => (
                 <li key={benefit} className="flex gap-3">
-                  <span aria-hidden="true" className="text-brand-green">&#10003;</span>
+                  <span aria-hidden="true" className="text-brand-blue">&#10003;</span>
                   {benefit}
                 </li>
               ))}
@@ -178,7 +178,7 @@ export default async function HandwritingWorksheetGeneratorPage() {
             alt={tool.sampleAlt}
             width={1200}
             height={760}
-            className="h-auto w-full rounded-2xl border border-slate-200 bg-white"
+            className="h-auto w-full"
           />
         </div>
       </section>
@@ -213,8 +213,8 @@ export default async function HandwritingWorksheetGeneratorPage() {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-6 px-4 pb-16 sm:px-6 lg:grid-cols-2 lg:px-8">
-        <div className="rounded-[32px] border border-slate-200 bg-white p-7 shadow-card">
+      <section className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 sm:px-6 lg:grid-cols-2 lg:px-8">
+        <div className="border-t border-slate-200 pt-7">
           <h2 id="how-to-use" className="text-3xl font-semibold tracking-tight text-slate-950">How to use this tool</h2>
           <ol className="mt-5 list-decimal space-y-3 pl-6 text-base leading-7 text-slate-600">
             {tool.howTo.map((step) => (
@@ -222,7 +222,7 @@ export default async function HandwritingWorksheetGeneratorPage() {
             ))}
           </ol>
         </div>
-        <div className="rounded-[32px] border border-slate-200 bg-white p-7 shadow-card">
+        <div className="border-t border-slate-200 pt-7">
           <h2 className="text-3xl font-semibold tracking-tight text-slate-950">Recommended settings</h2>
           <dl className="mt-5 space-y-4">
             {tool.settings.map((setting) => (
@@ -233,18 +233,18 @@ export default async function HandwritingWorksheetGeneratorPage() {
             ))}
           </dl>
         </div>
-        <div className="rounded-[32px] border border-blue-100 bg-blue-50 p-7">
+        <div className="border-t border-slate-200 pt-7">
           <h2 className="text-2xl font-semibold text-slate-950">{tool.practicalHeading}</h2>
           <p className="mt-3 leading-7 text-slate-700">{tool.practicalText}</p>
         </div>
-        <div className="rounded-[32px] border border-amber-100 bg-amber-50 p-7">
+        <div className="border-t border-slate-200 pt-7">
           <h2 className="text-2xl font-semibold text-slate-950">Current limitations</h2>
           <p className="mt-3 leading-7 text-slate-700">{tool.limitations}</p>
         </div>
       </section>
 
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="who-its-for">
-        <div className="rounded-[32px] border border-slate-200 bg-white p-7 shadow-card lg:p-10">
+        <div className="border-t border-slate-200 pt-8">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-brand-blue">Who it helps</p>
           <h2 id="who-its-for" className="mt-3 text-3xl font-semibold tracking-tight text-slate-950">
             Built for parents, teachers, and homeschoolers
@@ -287,7 +287,7 @@ export default async function HandwritingWorksheetGeneratorPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="guide-lines">
-        <div className="rounded-[32px] border border-emerald-100 bg-emerald-50 p-7 lg:p-10">
+        <div className="border-t border-slate-200 pt-8">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-brand-blue">Guide lines explained</p>
             <h2 id="guide-lines" className="mt-3 text-3xl font-semibold tracking-tight text-slate-950">
@@ -319,7 +319,7 @@ export default async function HandwritingWorksheetGeneratorPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="printing-tips">
-        <div className="rounded-[32px] border border-slate-200 bg-white p-7 shadow-card lg:p-10">
+        <div className="border-t border-slate-200 pt-8">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-brand-blue">Printing tips</p>
             <h2 id="printing-tips" className="mt-3 text-3xl font-semibold tracking-tight text-slate-950">
@@ -346,7 +346,7 @@ export default async function HandwritingWorksheetGeneratorPage() {
               lined paper, notes, and PDF conversion alongside this worksheet generator.
             </p>
           </div>
-          <div className="mt-8 rounded-3xl border border-slate-200 bg-slate-50 p-6">
+          <div className="mt-8 border-t border-slate-200 pt-6">
             <h3 className="text-lg font-semibold text-slate-950">Privacy</h3>
             <p className="mt-2 leading-7 text-slate-600">{tool.privacy}</p>
             <Link href={tool.guideHref} className="mt-4 inline-flex font-semibold text-brand-blue hover:underline">{tool.guideLabel} →</Link>
@@ -356,7 +356,7 @@ export default async function HandwritingWorksheetGeneratorPage() {
 
       {tool.deepDive && (
         <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="deep-dive">
-          <div className="rounded-[32px] border border-slate-200 bg-white p-7 shadow-card lg:p-10">
+          <div className="border-t border-slate-200 pt-8">
             <div className="max-w-3xl">
               <p className="text-sm font-semibold uppercase tracking-[0.22em] text-brand-blue">In-depth guide</p>
               <h2 id="deep-dive" className="mt-3 text-3xl font-semibold tracking-tight text-slate-950">
@@ -374,11 +374,11 @@ export default async function HandwritingWorksheetGeneratorPage() {
 
       <section className="mx-auto max-w-6xl px-4 pb-20 sm:px-6 lg:px-8" aria-labelledby="worksheet-faq">
         <h2 id="worksheet-faq" className="text-3xl font-semibold tracking-tight text-slate-950">Frequently asked questions</h2>
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
+        <div className="mt-6 divide-y divide-slate-200 border-y border-slate-200">
           {faqs.map((faq) => (
-            <div key={faq.question} className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div key={faq.question} className="py-6 first:pt-0 last:pb-0">
               <h3 className="text-lg font-semibold text-slate-950">{faq.question}</h3>
-              <p className="mt-3 leading-7 text-slate-600">{faq.answer}</p>
+              <p className="mt-3 max-w-3xl leading-7 text-slate-600">{faq.answer}</p>
             </div>
           ))}
         </div>

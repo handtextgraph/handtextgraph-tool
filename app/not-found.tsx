@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function NotFoundPage() {
   return (
     <main className="mx-auto flex min-h-[68vh] max-w-5xl items-center px-4 py-16 sm:px-6 lg:px-8">
-      <section className="w-full rounded-[32px] border border-slate-200 bg-white p-8 text-center shadow-card sm:p-10 lg:p-14">
+      <section className="w-full p-8 text-center sm:p-10 lg:p-14">
         <p className="text-sm font-semibold uppercase tracking-[0.24em] text-brand-blue">404 · Page not found</p>
         <h1 className="mx-auto mt-4 max-w-3xl text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">
           This page is not on the notebook

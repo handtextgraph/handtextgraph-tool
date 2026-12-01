@@ -91,7 +91,7 @@ export function GraphPaperGuideBody() {
         This guide walks through the{" "}
         <Link
           href="/tools/graph-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Graph Paper Generator
         </Link>{" "}
@@ -309,7 +309,7 @@ export function GraphPaperGuideBody() {
         For plotting coordinates, use the{" "}
         <Link
           href="/tools/coordinate-plane-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           coordinate plane generator
         </Link>
@@ -318,7 +318,7 @@ export function GraphPaperGuideBody() {
         drawn and labelled by hand. For sketching in three
         dimensions, use the{" "}        <Link
           href="/tools/isometric-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           isometric paper generator
         </Link>
@@ -326,7 +326,7 @@ export function GraphPaperGuideBody() {
         charts spanning wide ranges, use the{" "}
         <Link
           href="/tools/semi-log-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           semi-log paper generator
         </Link>
@@ -335,7 +335,7 @@ export function GraphPaperGuideBody() {
         bold lines every five or ten squares, use the{" "}
         <Link
           href="/tools/engineering-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           engineering paper generator
         </Link>
@@ -348,7 +348,7 @@ export function GraphPaperGuideBody() {
         writing rather than drawing, the{" "}
         <Link
           href="/tools/lined-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper generator
         </Link>{" "}
@@ -357,21 +357,21 @@ export function GraphPaperGuideBody() {
         help with letter heights, the{" "}
         <Link
           href="/tools/handwriting-practice-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           handwriting practice paper generator
         </Link>{" "}
         builds three-line rows with a dashed midline, and the{" "}
         <Link
           href="/guides/handwriting-practice"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           handwriting practice guide
         </Link>{" "}
         explains how to use them. The{" "}
         <Link
           href="/guides/cornell-notes"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Cornell notes guide
         </Link>{" "}

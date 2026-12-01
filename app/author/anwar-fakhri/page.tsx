@@ -46,7 +46,7 @@ export default function AnwarFakhriProfilePage() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-16 sm:px-6 lg:px-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema) }} />
-      <article className="rounded-[32px] border border-slate-200 bg-white p-6 shadow-card sm:p-8 lg:p-12">
+      <article>
         <div className="grid gap-8 md:grid-cols-[220px,1fr] md:items-center">
           <Image
             src={siteAuthor.imagePath}
@@ -60,7 +60,7 @@ export default function AnwarFakhriProfilePage() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.24em] text-brand-blue">Author profile</p>
             <h1 className="mt-3 text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">{siteAuthor.name}</h1>
-            <p className="mt-3 text-base font-semibold text-brand-green">{siteAuthor.role}</p>
+            <p className="mt-3 text-base font-semibold text-brand-blue">{siteAuthor.role}</p>
             <p className="mt-6 text-lg leading-8 text-slate-600">{siteAuthor.shortBio}</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={siteAuthor.pinterestUrl} target="_blank" rel="noopener noreferrer" className="rounded-full bg-brand-blue px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700">Pinterest profile</a>
@@ -78,7 +78,7 @@ export default function AnwarFakhriProfilePage() {
           </div>
         </section>
 
-        <section className="mt-12 border-t border-slate-200 pt-10"><h2 className="text-2xl font-semibold text-slate-950">Start creating</h2><p className="mt-4 max-w-2xl text-lg leading-8 text-slate-600">Open the main converter for handwritten pages, or browse the full collection when you need a worksheet, puzzle, assignment, or printable template.</p><div className="mt-6 flex flex-wrap gap-3"><Link href="/#tool" className="rounded-xl bg-brand-coral px-5 py-3 font-bold text-white">Open converter</Link><Link href="/tools" className="rounded-xl border border-brand-teal px-5 py-3 font-bold text-brand-teal">Browse tools</Link></div></section>
+        <section className="mt-12 border-t border-slate-200 pt-10"><h2 className="text-2xl font-semibold text-slate-950">Start creating</h2><p className="mt-4 max-w-2xl text-lg leading-8 text-slate-600">Open the main converter for handwritten pages, or browse the full collection when you need a worksheet, puzzle, assignment, or printable template.</p><div className="mt-6 flex flex-wrap gap-3"><Link href="/#tool" className="rounded-xl bg-brand-blue px-5 py-3 font-bold text-white">Open converter</Link><Link href="/tools" className="rounded-xl border border-brand-blue px-5 py-3 font-bold text-brand-blue">Browse tools</Link></div></section>
 
       </article>
     </main>

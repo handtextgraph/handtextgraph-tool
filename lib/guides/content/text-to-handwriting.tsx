@@ -61,7 +61,7 @@ export function TextToHandwritingGuideBody() {
       </p>
       <p>
         The{" "}
-        <Link href="/" className="font-bold text-brand-teal hover:underline">
+        <Link href="/" className="font-bold text-brand-blue hover:underline">
           text to handwriting converter
         </Link>{" "}
         on this site does exactly that, free and without an account. The
@@ -137,7 +137,7 @@ export function TextToHandwritingGuideBody() {
           <strong>Assignments</strong> — for a full assignment, the{" "}
           <Link
             href="/tools/text-to-handwriting-pdf"
-            className="font-bold text-brand-teal hover:underline"
+            className="font-bold text-brand-blue hover:underline"
           >
             text to handwriting PDF
           </Link>{" "}
@@ -146,7 +146,7 @@ export function TextToHandwritingGuideBody() {
           the{" "}
           <Link
             href="/tools/word-to-handwriting"
-            className="font-bold text-brand-teal hover:underline"
+            className="font-bold text-brand-blue hover:underline"
           >
             word to handwriting converter
           </Link>{" "}
@@ -162,7 +162,7 @@ export function TextToHandwritingGuideBody() {
           a sheet from the{" "}
           <Link
             href="/tools/handwriting-worksheet-generator"
-            className="font-bold text-brand-teal hover:underline"
+            className="font-bold text-brand-blue hover:underline"
           >
             handwriting worksheet generator
           </Link>{" "}
@@ -198,7 +198,7 @@ export function TextToHandwritingGuideBody() {
           <strong>Try a cursive style for short pieces.</strong> The{" "}
           <Link
             href="/cursive-text-generator"
-            className="font-bold text-brand-teal hover:underline"
+            className="font-bold text-brand-blue hover:underline"
           >
             cursive text generator
           </Link>{" "}
@@ -225,7 +225,7 @@ export function TextToHandwritingGuideBody() {
         paper you print on matters as much as the style you pick. A{" "}
         <Link
           href="/tools/lined-paper-generator"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper generator
         </Link>{" "}

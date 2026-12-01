@@ -11,7 +11,7 @@ const field = "w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 te
 const secondary = "rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:border-slate-300 disabled:opacity-40";
 const templates: Record<Template, { accent: string; title: string }> = {
   classic: { accent: "#2563eb", title: "Classic classroom" },
-  primary: { accent: "#16a06b", title: "Primary practice" },
+  primary: { accent: "#2563eb", title: "Primary practice" },
   minimal: { accent: "#334155", title: "Minimal ink" },
 };
 const initialQuestions: Question[] = [

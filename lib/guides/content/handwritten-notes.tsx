@@ -93,7 +93,7 @@ export function HandwrittenNotesGuideBody() {
         hours — and most students give up halfway through. The{" "}
         <Link
           href="/tools/handwritten-notes"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Handwritten Notes Generator
         </Link>{" "}
@@ -387,7 +387,7 @@ export function HandwrittenNotesGuideBody() {
         bullets, the{" "}
         <Link
           href="/guides/cornell-notes"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           Cornell notes guide
         </Link>{" "}
@@ -411,14 +411,14 @@ export function HandwrittenNotesGuideBody() {
         will write out by hand later — the{" "}
         <Link
           href="/tools/lined-paper-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper tool
         </Link>{" "}
         prints the sheets themselves, and the{" "}
         <Link
           href="/guides/lined-paper"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           lined paper guide
         </Link>{" "}
@@ -427,14 +427,14 @@ export function HandwrittenNotesGuideBody() {
         all, the{" "}
         <Link
           href="/guides/text-to-handwriting"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           text-to-handwriting guide
         </Link>{" "}
         walks through the general converter first, while the{" "}
         <Link
           href="/guides/handwriting-practice"
-          className="font-bold text-brand-teal hover:underline"
+          className="font-bold text-brand-blue hover:underline"
         >
           handwriting practice guide
         </Link>{" "}
