@@ -55,7 +55,7 @@ export function TextExtractionTool() {
 
   return (
     <div>
-      <div className="rounded-[28px] border border-amber-200 bg-amber-50 p-5 shadow-card sm:p-6" role="note">
+      <div className="border-t border-slate-200 pt-6" role="note">
         <h2 className="text-xl font-semibold text-slate-950">Important: this page does not read handwriting from photos</h2>
         <p className="mt-2 leading-7 text-slate-700">
           There is no handwriting OCR on this site — no tool here can turn a photo or scan of handwriting
@@ -92,7 +92,7 @@ export function TextExtractionTool() {
           className="mt-4 block w-full text-sm text-slate-600 file:mr-3 file:rounded-full file:border-0 file:bg-blue-50 file:px-3 file:py-2 file:font-semibold file:text-brand-blue"
           onChange={(e) => void readTxtFile(e.target.files?.[0])}
         />
-        {txtName && !txtError && <p className="mt-2 text-sm font-semibold text-emerald-700">{txtName} is loaded below.</p>}
+        {txtName && !txtError && <p className="mt-2 text-sm font-semibold text-blue-700">{txtName} is loaded below.</p>}
         {txtError && <p role="alert" className="mt-3 rounded-xl bg-red-50 p-3 text-sm text-red-700">{txtError}</p>}
       </div>
 
