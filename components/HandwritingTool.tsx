@@ -1255,7 +1255,7 @@ export function HandwritingTool({ profile = "default" }: { profile?: ToolProfile
         </div>
       </div>
 
-      <div className="preview-panel page-preview relative self-start bg-[#F8FAFC] px-5 py-6 sm:px-7 lg:min-h-[760px]">
+      <div className="preview-panel page-preview relative self-start bg-[#F8FAFC] px-5 py-6 sm:px-7 lg:sticky lg:top-24 lg:min-h-[760px]">
         {isRendering && <div className="absolute left-0 top-0 h-[3px] w-full animate-pulse bg-brand-blue" />}
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
           <div>
