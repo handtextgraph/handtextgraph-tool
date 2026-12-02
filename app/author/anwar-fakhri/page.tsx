@@ -8,12 +8,12 @@ import { defaultSocialImage } from "@/lib/seo";
 const siteUrl = siteConfig.origin;
 
 export const metadata: Metadata = {
-  title: "Anwar Fakhri | Founder and Editor of HandTextGraph",
+  title: "M Shams ul Haq | Founder and Editor of HandTextGraph",
   description:
-    "Meet Anwar Fakhri, the independent maker behind HandTextGraph — building free browser-based writing, handwriting and classroom tools, one tool at a time.",
+    "Meet M Shams ul Haq, the independent maker behind HandTextGraph — building free browser-based writing, handwriting and classroom tools, one tool at a time.",
   alternates: { canonical: siteAuthor.profilePath },
   openGraph: {
-    title: "Anwar Fakhri | HandTextGraph",
+    title: "M Shams ul Haq | HandTextGraph",
     description: siteAuthor.shortBio,
     url: siteAuthor.profilePath,
     type: "profile",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anwar Fakhri | HandTextGraph",
+    title: "M Shams ul Haq | HandTextGraph",
     description: siteAuthor.shortBio,
     images: [defaultSocialImage.url],
   },
@@ -36,7 +36,6 @@ export default function AnwarFakhriProfilePage() {
       "@id": `${siteUrl}${siteAuthor.profilePath}#person`,
       name: siteAuthor.name,
       url: `${siteUrl}${siteAuthor.profilePath}`,
-      image: `${siteUrl}${siteAuthor.imagePath}`,
       jobTitle: siteAuthor.role,
       sameAs: [siteAuthor.pinterestUrl],
       worksFor: { "@type": "Organization", name: "HandTextGraph", url: siteUrl },
@@ -48,15 +47,6 @@ export default function AnwarFakhriProfilePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema) }} />
       <article>
         <div className="grid gap-8 md:grid-cols-[220px,1fr] md:items-center">
-          <Image
-            src={siteAuthor.imagePath}
-            alt="Anwar Fakhri, founder and editor of HandTextGraph"
-            width={640}
-            height={960}
-            priority
-            sizes="(max-width: 768px) 176px, 220px"
-            className="h-60 w-44 rounded-3xl object-cover object-top shadow-card md:h-[330px] md:w-[220px]"
-          />
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.24em] text-brand-blue">Author profile</p>
             <h1 className="mt-3 text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">{siteAuthor.name}</h1>
