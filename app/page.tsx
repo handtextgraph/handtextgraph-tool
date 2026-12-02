@@ -132,5 +132,10 @@ export default function HomePage(){return <main className="bg-brand-paper text-b
         </details>
       ))}
     </div>
+
+    <h2 className="mt-14 font-heading text-3xl font-extrabold leading-tight tracking-[-.04em]">Proofread the page before you print it</h2>
+    <p className="mt-2 text-sm leading-7 text-[#4B5563]">Added December 2026.</p>
+    <p className="mt-6 text-lg leading-8 text-[#4B5563]">The converter copies your text exactly as you typed it, including every typo. A misspelt word in the input becomes a misspelt word in handwriting, and because handwriting is harder to skim than typed text, mistakes are easier to miss once the page is rendered. So read the finished pages in the preview before you export them — slowly, word by word, not just a glance at the layout. Pay extra attention to names, dates, and numbers, which spellcheckers in other apps often ignore, and to words that sound alike, like their and there, which a basic spellchecker won't flag.</p>
+    <p className="mt-4 text-lg leading-8 text-[#4B5563]">Also check where pages break. A long paragraph that runs over a page edge can leave a heading stranded at the bottom of a page, and a list can end up half on one page and half on the next. If a break lands in an awkward spot, add a blank line or move a heading so the page turns at a natural pause. If you spot a mistake after exporting, fix the text and export the page again instead of correcting the printout by hand — a correction in a different pen stands out more than the error did.</p>
   </section>
 </main>}
