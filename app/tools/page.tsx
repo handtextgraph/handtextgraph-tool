@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Eyebrow, PublicContainer, ToolDirectoryLink } from "@/components/ui/PublicUi";
+import { ToolCard } from "@/components/ToolCard";
+import { Eyebrow, PublicContainer } from "@/components/ui/PublicUi";
 import { defaultSocialImage } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
-import { toolCategories, toolCategoryIntros, toolsInCategory } from "@/lib/tool-catalog";
+import { toolCategories, toolCategoryIntros, toolsInCategory, type ToolCategory } from "@/lib/tool-catalog";
 
 export const metadata: Metadata = {
   title: "Free Handwriting, Printable Paper & Classroom Tools",
@@ -24,6 +25,16 @@ export const metadata: Metadata = {
   },
 };
 
+// The catalogue's "/#tool" entry is the converter on the homepage itself
+// and "/templates" is the templates hub, not a tool — both are excluded so
+// the directory below is exactly the 46 tools in the catalogue (same rule
+// as the homepage tools list).
+const toolDirectoryExclusions = new Set(["/#tool", "/templates"]);
+
+function toolsForDirectory(category: ToolCategory) {
+  return toolsInCategory(category).filter((tool) => !toolDirectoryExclusions.has(tool.href));
+}
+
 export default function ToolsPage() {
   return (
     <main>
@@ -42,17 +53,17 @@ export default function ToolsPage() {
       <PublicContainer className="py-16 lg:py-20">
         {toolCategories.map((category, index) => (
           <section id={category.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")} key={category} className={`${index ? "mt-20 " : ""}scroll-mt-28`} aria-labelledby={`tool-category-${index}`}>
-            <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr]">
-              <div>
-                <Eyebrow>{category}</Eyebrow>
-                <h2 id={`tool-category-${index}`} className="mt-3 font-heading text-3xl font-bold text-platform-navy">
-                  {toolCategoryIntros[category]}
-                </h2>
-              </div>
-              <div className="divide-y divide-platform-border border-y border-platform-border">
-                {toolsInCategory(category).map((tool) => <ToolDirectoryLink key={tool.href} {...tool} />)}
-              </div>
-            </div>
+            <Eyebrow>{category}</Eyebrow>
+            <h2 id={`tool-category-${index}`} className="mt-3 font-heading text-3xl font-bold text-platform-navy">
+              {toolCategoryIntros[category]}
+            </h2>
+            <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {toolsForDirectory(category).map((tool) => (
+                <li key={tool.href} className="h-full">
+                  <ToolCard tool={tool} titleAs="h3" />
+                </li>
+              ))}
+            </ul>
           </section>
         ))}
       </PublicContainer>
