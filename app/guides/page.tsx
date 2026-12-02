@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import { GuideCard } from "@/components/GuideCard";
 import { getPublishedGuides } from "@/lib/guides";
 import { absoluteUrl } from "@/lib/site-config";
 
@@ -15,25 +15,16 @@ export const metadata: Metadata = {
       "Step-by-step guides for the HandTextGraph studio: convert text to handwriting, make signatures, word searches, invitations, and printable paper — free, in your browser.",
     url: "/guides",
     type: "website",
-    images: [{ url: absoluteUrl("/guides/text-to-handwriting.svg"), alt: "A lined paper page with handwritten-style lines and a coral pen" }],
+    images: [{ url: absoluteUrl("/images/guides/text-to-handwriting.webp"), alt: "Lined notebook page with blue cursive handwriting, a blue pen, and keyboard keys turning into handwriting strokes" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Guides — How to Convert Text to Handwriting and More | HandTextGraph",
     description:
       "Step-by-step guides for the HandTextGraph studio: convert text to handwriting, make signatures, word searches, invitations, and printable paper — free, in your browser.",
-    images: [absoluteUrl("/guides/text-to-handwriting.svg")],
+    images: [absoluteUrl("/images/guides/text-to-handwriting.webp")],
   },
 };
-
-function formatDate(isoDate: string): string {
-  return new Date(`${isoDate}T00:00:00Z`).toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-    timeZone: "UTC",
-  });
-}
 
 export default function GuidesPage() {
   const guides = getPublishedGuides();
@@ -56,62 +47,21 @@ export default function GuidesPage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
+        <h2 className="font-heading text-3xl font-extrabold leading-tight tracking-[-.04em] text-brand-ink">
+          All guides
+        </h2>
         {guides.length === 0 ? (
-          <p className="text-lg leading-8 text-[#4B5563]">
+          <p className="mt-4 text-lg leading-8 text-[#4B5563]">
             The first guide is on its way — check back soon.
           </p>
         ) : (
-          <div className="divide-y divide-[#E5E7EB] border-y border-[#E5E7EB]">
+          <ul className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {guides.map((guide) => (
-              <article
-                key={guide.slug}
-                className="flex gap-5 py-7 first:pt-0 last:pb-0 sm:gap-6"
-              >
-                <Link
-                  href={`/guides/${guide.slug}`}
-                  aria-label={guide.title}
-                  className="hidden w-32 shrink-0 sm:block"
-                >
-                  <Image
-                    src={guide.image}
-                    alt={guide.imageAlt}
-                    width={800}
-                    height={600}
-                    className="h-auto w-full"
-                  />
-                </Link>
-                <div className="min-w-0 flex-1">
-                  <p className="text-xs font-extrabold uppercase tracking-[.18em] text-brand-blue">
-                    {guide.targetKeyword}
-                  </p>
-                  <h2 className="mt-2 font-heading text-2xl font-extrabold leading-snug text-brand-ink">
-                    <Link
-                      href={`/guides/${guide.slug}`}
-                      className="hover:text-brand-blue"
-                    >
-                      {guide.title}
-                    </Link>
-                  </h2>
-                  <p className="mt-2 leading-7 text-[#4B5563]">
-                    {guide.description}
-                  </p>
-                  <p className="mt-3 text-sm font-semibold text-[#6B7280]">
-                    {guide.datePublished
-                      ? formatDate(guide.datePublished)
-                      : null}
-                    {guide.datePublished ? " · " : ""}
-                    {guide.readMinutes} min read
-                  </p>
-                  <Link
-                    href={`/guides/${guide.slug}`}
-                    className="mt-3 inline-flex items-center gap-2 font-extrabold text-brand-blue hover:underline"
-                  >
-                    Read more <span aria-hidden="true">→</span>
-                  </Link>
-                </div>
-              </article>
+              <li key={guide.slug} className="flex">
+                <GuideCard guide={guide} />
+              </li>
             ))}
-          </div>
+          </ul>
         )}
 
         <div className="mt-14 border-t border-[#E5E7EB] pt-10">

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, ContentPanel } from "@/components/ui/PublicUi";
+import { GuideCard } from "@/components/GuideCard";
 import { getGuideContent } from "@/lib/guides/content";
 import { getPublishedGuide, getPublishedGuides } from "@/lib/guides";
 import { siteAuthor } from "@/lib/author";
@@ -144,10 +145,10 @@ export default async function GuidePage({ params }: Props) {
           <Image
             src={guide.image}
             alt={guide.imageAlt}
-            width={800}
-            height={600}
+            width={1200}
+            height={675}
             priority
-            className="h-auto w-full"
+            className="aspect-[16/9] w-full object-cover"
           />
         </div>
 
@@ -219,32 +220,13 @@ export default async function GuidePage({ params }: Props) {
               : "More guides are on the way"}
           </h2>
           {relatedGuides.length > 0 ? (
-            <div className="mt-5 divide-y divide-[#E5E7EB] border-y border-[#E5E7EB]">
+            <ul className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {relatedGuides.map((other) => (
-                <article
-                  key={other.slug}
-                  className="py-6 first:pt-0 last:pb-0"
-                >
-                  <h3 className="font-heading text-xl font-extrabold text-brand-ink">
-                    <Link
-                      href={`/guides/${other.slug}`}
-                      className="hover:text-brand-blue"
-                    >
-                      {other.title}
-                    </Link>
-                  </h3>
-                  <p className="mt-2 leading-7 text-[#4B5563]">
-                    {other.description}
-                  </p>
-                  <Link
-                    href={`/guides/${other.slug}`}
-                    className="mt-3 inline-flex items-center gap-2 font-extrabold text-brand-blue hover:underline"
-                  >
-                    Read more <span aria-hidden="true">→</span>
-                  </Link>
-                </article>
+                <li key={other.slug} className="flex">
+                  <GuideCard guide={other} />
+                </li>
               ))}
-            </div>
+            </ul>
           ) : (
             <p className="mt-3 max-w-2xl leading-7 text-[#4B5563]">
               This is the first guide in the series. More how-tos — for

@@ -1243,3 +1243,4 @@ triplelift.com, 14706, RESELLER, 6c33edb13117fd86
 appnexus.com, 3920, RESELLER, f5ab79cb980f11d1
 triplelift.com, 14848, RESELLER, 6c33edb13117fd86
 lijit.com, 568191, RESELLER, fafdf38b16bf6b2b
+google.com, pub-5045380130139381, DIRECT, f08c47fec0942fa0

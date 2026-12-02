@@ -167,7 +167,7 @@ export function PrintableTemplateStudio() {
             <p className="mt-4 text-sm leading-6 text-slate-600" role="status" aria-live="polite">{status} PDF is recommended when exact print sizing matters.</p>
           </div>
 
-          <div className="lg:sticky lg:top-24">
+          <div>
             <div className="rounded-3xl border border-slate-200 bg-slate-200/60 p-4 shadow-card sm:p-6">
               <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
                 <h3 className="text-xl font-semibold text-slate-950">Live preview</h3>

@@ -376,7 +376,7 @@ export function WorksheetGenerator() {
         </div>
       </div>
 
-      <div className="lg:sticky lg:top-6 lg:self-start">
+      <div className="lg:self-start">
         <div className="rounded-[28px] border border-slate-200 bg-white p-5 shadow-card sm:p-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>

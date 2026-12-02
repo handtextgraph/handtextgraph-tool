@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { HandwritingToolLoader } from "@/components/HandwritingToolLoader";
 import { getPublishedGuides } from "@/lib/guides";
-import { toolCategories, toolsInCategory, type ToolCategory } from "@/lib/tool-catalog";
+import { GuideCard } from "@/components/GuideCard";
+import { ToolCard } from "@/components/ToolCard";
+import { toolCategories, toolCategoryIntros, toolsInCategory, type ToolCategory } from "@/lib/tool-catalog";
 
 export const metadata: Metadata = {
   title: "Text to Handwriting Converter Free Online | HandTextGraph",
@@ -89,30 +91,31 @@ export default function HomePage(){return <main className="bg-brand-paper text-b
     <p className="mt-4 text-lg leading-8 text-[#4B5563]">Your privacy is part of the same deal. The handwriting renderer runs in your browser, so the text you type is not sent to our application server just to create the output, and you can begin without an account. Normal hosting, security, consented analytics, and advertising services may still process technical usage data; the plain-language <Link href="/privacy-policy" className="font-bold text-brand-blue hover:underline">privacy policy</Link> explains what that means.</p>
   </section>
 
-  <section className="mx-auto max-w-4xl px-4 pb-16 sm:px-6 lg:px-8">
+  <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <h2 className="font-heading text-3xl font-extrabold leading-tight tracking-[-.04em]">Guides</h2>
     <p className="mt-4 text-lg leading-8 text-[#4B5563]">Step-by-step guides for the converter, the paper generators, and the classroom tools — each one walks through a single tool from first click to finished download.</p>
-    <ul className="mt-6 space-y-4">
+    <ul className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {guides.map((guide) => (
-        <li key={guide.slug}>
-          <Link href={`/guides/${guide.slug}`} className="font-bold text-brand-blue hover:underline">{guide.title}</Link>
-          <span className="mt-0.5 block leading-7 text-[#4B5563]">{guide.description}</span>
+        <li key={guide.slug} className="flex">
+          <GuideCard guide={guide} />
         </li>
       ))}
     </ul>
-    <p className="mt-6 leading-7 text-[#4B5563]"><Link href="/guides" className="font-bold text-brand-blue hover:underline">Browse all guides →</Link></p>
+    <p className="mt-8 leading-7 text-[#4B5563]"><Link href="/guides" className="font-bold text-brand-blue hover:underline">Browse all guides →</Link></p>
+  </section>
+
+  <section className="mx-auto max-w-4xl px-4 pb-16 pt-2 sm:px-6 lg:px-8">
 
     <h2 className="mt-14 font-heading text-3xl font-extrabold leading-tight tracking-[-.04em]">All tools</h2>
     <p className="mt-4 text-lg leading-8 text-[#4B5563]">Every free tool on the site, grouped by family. Start with handwriting, pick a paper, build a classroom activity, or make something personal.</p>
     {toolCategories.map((category) => (
       <div key={category}>
         <h3 className="mt-10 font-heading text-2xl font-extrabold tracking-[-.03em]">{category}</h3>
-        <p className="mt-2 leading-7 text-[#4B5563]">{category === "Handwriting" ? "Shape typed words into readable, printable pages." : category === "Printable paper" ? "Generate physically accurate paper for writing, plotting, music, drawing, and technical work." : category === "Practice and classroom" ? "Use your own words to create activities that match the lesson." : "Simple workspaces for useful one-off designs."}</p>
-        <ul className="mt-4 space-y-4">
+        <p className="mt-2 leading-7 text-[#4B5563]">{toolCategoryIntros[category]}</p>
+        <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {toolsForHomepage(category).map((tool) => (
-            <li key={tool.href}>
-              <Link href={tool.href} className="font-bold text-brand-blue hover:underline">{tool.name}</Link>
-              <span className="mt-0.5 block leading-7 text-[#4B5563]">{tool.description}</span>
+            <li key={tool.href} className="h-full">
+              <ToolCard tool={tool} titleAs="h4" />
             </li>
           ))}
         </ul>
