@@ -74,18 +74,10 @@ export default function AboutPage() {
       <section className="mt-12">
         <h2 className="text-2xl font-semibold text-slate-950">Who is behind this</h2>
         <div className="mt-6 grid gap-6 sm:grid-cols-[140px,1fr] sm:items-start">
-          <Image
-            src={siteAuthor.imagePath}
-            alt="Anwar Malik, founder and editor of HandTextGraph"
-            width={640}
-            height={960}
-            sizes="140px"
-            className="h-48 w-36 rounded-3xl object-cover object-top"
-          />
           <div className="space-y-4 text-lg leading-8 text-slate-600">
             <p>
               HandTextGraph is built and maintained by{" "}
-              <strong className="text-slate-950">Anwar Malik</strong> as a small, independently run project.
+              <strong className="text-slate-950">M Shams ul Haq</strong> as a small, independently run project.
               Anwar develops the converter and writes and edits its practical guides.
             </p>
             <p>
@@ -159,7 +151,7 @@ export default function AboutPage() {
           The tool is currently free to use without an account, subscription, or paywall.
         </p>
         <p className="mt-4 text-lg leading-8 text-slate-600">
-          If something is broken, unclear, or missing a feature you need, the fastest way to reach Anwar Malik is
+          If something is broken, unclear, or missing a feature you need, the fastest way to reach M Shams ul Haq is
           the{" "}
           <Link href="/contact" className="font-semibold text-slate-950 underline">
             Contact page
