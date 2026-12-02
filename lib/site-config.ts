@@ -16,7 +16,7 @@ export const siteConfig = {
   origin: resolveOrigin(),
   hasConfiguredOrigin: Boolean(rawOrigin),
   description: "Free browser-based handwriting, printable paper, worksheet, puzzle, drawing, and poster tools.",
-  email: "handwritingmaker@gmail.com",
+  email: "handtextgraph@gmail.com",
 } as const;
 
 export function absoluteUrl(path = "/") {
