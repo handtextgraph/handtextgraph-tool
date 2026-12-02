@@ -54,7 +54,7 @@ export default function AnwarFakhriProfilePage() {
             <p className="mt-6 text-lg leading-8 text-slate-600">{siteAuthor.shortBio}</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={siteAuthor.pinterestUrl} target="_blank" rel="noopener noreferrer" className="rounded-full bg-brand-blue px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700">Pinterest profile</a>
-              <a href={`mailto:${siteAuthor.email}`} className="rounded-full border border-slate-200 px-5 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">Email Anwar</a>
+              <a href={`mailto:${siteAuthor.email}`} className="rounded-full border border-slate-200 px-5 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">Email M Shams ul Haq</a>
             </div>
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function AnwarFakhriProfilePage() {
         <section className="mt-12 border-t border-slate-200 pt-10">
           <h2 className="text-2xl font-semibold text-slate-950">Work at HandTextGraph</h2>
           <div className="mt-4 space-y-4 text-lg leading-8 text-slate-600">
-            <p>Anwar designs and maintains the browser-based handwriting converter, printable page systems, and classroom activity tools that make up HandTextGraph.</p>
+            <p>M Shams ul Haq designs and maintains the browser-based handwriting converter, printable page systems, and classroom activity tools that make up HandTextGraph.</p>
             <p>His focus is straightforward: keep the tools useful, explain their limits clearly, and make every page easier to understand on both a phone and a desktop.</p>
           </div>
         </section>
