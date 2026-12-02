@@ -78,7 +78,7 @@ export default function AboutPage() {
             <p>
               HandTextGraph is built and maintained by{" "}
               <strong className="text-slate-950">M Shams ul Haq</strong> as a small, independently run project.
-              Anwar develops the converter and writes and edits its practical guides.
+              M Shams ul Haq develops the converter and writes and edits its practical guides.
             </p>
             <p>
               The site is a text-to-handwriting converter and a collection of handwriting tools: printable paper
@@ -91,7 +91,7 @@ export default function AboutPage() {
             </p>
             <p className="text-base font-semibold">
               <Link href={siteAuthor.profilePath} rel="author" className="text-slate-950 underline">
-                Read Anwar&apos;s author profile
+                Read M Shams ul Haq&apos;s author profile
               </Link>
               {" · "}
               <a
