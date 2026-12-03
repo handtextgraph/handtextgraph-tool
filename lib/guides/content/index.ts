@@ -56,6 +56,10 @@ import {
   EngineeringPaperGuideBody,
   engineeringPaperFaqs,
 } from "./engineering-paper";
+import {
+  HandwritingFontGuideBody,
+  handwritingFontFaqs,
+} from "./handwriting-font";
 
 export type GuideContent = {
   Body: ComponentType;
@@ -126,6 +130,10 @@ export const guideContent: Record<string, GuideContent> = {
   "engineering-paper": {
     Body: EngineeringPaperGuideBody,
     faqs: engineeringPaperFaqs,
+  },
+  "handwriting-font": {
+    Body: HandwritingFontGuideBody,
+    faqs: handwritingFontFaqs,
   },
 };
 
