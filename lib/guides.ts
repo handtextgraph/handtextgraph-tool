@@ -272,6 +272,26 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-11-24",
     readMinutes: 10,
   },
+  {
+    slug: "handwriting-font",
+    title: "How to Use a Handwriting Font Generator",
+    description:
+      "Preview your words in eleven free handwriting fonts — pick a style for invitations, worksheets, or headings, then export it as a PNG, JPG, or PDF image.",
+    targetKeyword: "handwriting font generator",
+    toolHref: "/handwriting-font",
+    toolLabel: "Handwriting Font Generator",
+    image: "/images/guides/handwriting-font.webp",
+    imageAlt: "Blue cursive sample letters Aa b c d e on a white page with a blue pen",
+    relatedTools: [
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/fancy-text-generator", label: "Fancy Text Generator" },
+      { href: "/", label: "Text to Handwriting Converter" },
+    ],
+    published: true,
+    datePublished: "2026-12-03",
+    readMinutes: 9,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
