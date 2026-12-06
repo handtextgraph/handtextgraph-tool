@@ -60,6 +60,10 @@ import {
   HandwritingFontGuideBody,
   handwritingFontFaqs,
 } from "./handwriting-font";
+import {
+  CalligraphyGeneratorGuideBody,
+  calligraphyGeneratorFaqs,
+} from "./calligraphy-generator";
 
 export type GuideContent = {
   Body: ComponentType;
@@ -134,6 +138,10 @@ export const guideContent: Record<string, GuideContent> = {
   "handwriting-font": {
     Body: HandwritingFontGuideBody,
     faqs: handwritingFontFaqs,
+  },
+  "calligraphy-generator": {
+    Body: CalligraphyGeneratorGuideBody,
+    faqs: calligraphyGeneratorFaqs,
   },
 };
 
