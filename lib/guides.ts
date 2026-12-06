@@ -292,6 +292,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-03",
     readMinutes: 9,
   },
+  {
+    slug: "calligraphy-generator",
+    title: "How to Use a Calligraphy Generator",
+    description:
+      "Render your words in Soft Cursive or Ink Flow — pick a style for invitations, cards, or quotes, set up the page, and export it as PNG, JPG, or PDF.",
+    targetKeyword: "calligraphy generator",
+    toolHref: "/calligraphy-generator",
+    toolLabel: "Calligraphy Generator",
+    image: "/images/guides/calligraphy-generator.webp",
+    imageAlt:
+      "Calligraphy-style sample words in flowing blue script on a white page with a pen",
+    relatedTools: [
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/fancy-text-generator", label: "Fancy Text Generator" },
+      { href: "/", label: "Text to Handwriting Converter" },
+    ],
+    published: true,
+    datePublished: "2026-12-06",
+    readMinutes: 10,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
