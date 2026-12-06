@@ -49,7 +49,7 @@ const staticRoutes = [
   { path: "/about", changeFrequency: "monthly", priority: 0.6, lastModified: "2026-12-03" },
   { path: "/author/anwar-fakhri", changeFrequency: "monthly", priority: 0.7, lastModified: "2026-12-03" },
   { path: "/templates", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-11-16" },
-  { path: "/guides", changeFrequency: "weekly", priority: 0.8, lastModified: "2026-12-02" },
+  { path: "/guides", changeFrequency: "weekly", priority: 0.8, lastModified: "2026-12-06" },
   { path: "/contact", changeFrequency: "monthly", priority: 0.6, lastModified: "2026-12-03" },
   { path: "/responsible-use", changeFrequency: "yearly", priority: 0.5, lastModified: "2026-12-02" },
   { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.4, lastModified: "2026-12-03" },
