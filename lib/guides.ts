@@ -323,7 +323,7 @@ export const guides: readonly Guide[] = [
     toolLabel: "Fancy Text Generator",
     image: "/images/guides/fancy-text-generator.webp",
     imageAlt:
-      "The words Write something fancy shown in bold, script, and small-caps styles on a white page",
+      "The word SWIRL shown in four fancy text styles — bold script, bubble letters, small caps, and decorative Unicode",
     relatedTools: [
       { href: "/cursive-text-generator", label: "Cursive Text Generator" },
       { href: "/calligraphy-generator", label: "Calligraphy Generator" },
