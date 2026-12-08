@@ -152,6 +152,7 @@ export const guideContent: Record<string, GuideContent> = {
     faqs: fancyTextGeneratorFaqs,
   },
 };
+
 export function getGuideContent(slug: string): GuideContent | undefined {
   return guideContent[slug];
 }
