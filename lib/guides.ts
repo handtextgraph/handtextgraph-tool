@@ -313,6 +313,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-06",
     readMinutes: 10,
   },
+  {
+    slug: "fancy-text-generator",
+    title: "How to Use a Fancy Text Generator",
+    description:
+      "Turn plain words into bold, script, circled, and small-caps Unicode text — pick from eleven styles, copy one, and paste it into any bio, caption, or display name.",
+    targetKeyword: "fancy text generator",
+    toolHref: "/fancy-text-generator",
+    toolLabel: "Fancy Text Generator",
+    image: "/images/guides/fancy-text-generator.webp",
+    imageAlt:
+      "The words Write something fancy shown in bold, script, and small-caps styles on a white page",
+    relatedTools: [
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/", label: "Text to Handwriting Converter" },
+    ],
+    published: true,
+    datePublished: "2026-12-08",
+    readMinutes: 10,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
