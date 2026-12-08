@@ -64,6 +64,10 @@ import {
   CalligraphyGeneratorGuideBody,
   calligraphyGeneratorFaqs,
 } from "./calligraphy-generator";
+import {
+  FancyTextGeneratorGuideBody,
+  fancyTextGeneratorFaqs,
+} from "./fancy-text-generator";
 
 export type GuideContent = {
   Body: ComponentType;
@@ -142,6 +146,10 @@ export const guideContent: Record<string, GuideContent> = {
   "calligraphy-generator": {
     Body: CalligraphyGeneratorGuideBody,
     faqs: calligraphyGeneratorFaqs,
+  },
+  "fancy-text-generator": {
+    Body: FancyTextGeneratorGuideBody,
+    faqs: fancyTextGeneratorFaqs,
   },
 };
 
