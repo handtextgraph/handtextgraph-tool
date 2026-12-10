@@ -68,6 +68,11 @@ import {
   FancyTextGeneratorGuideBody,
   fancyTextGeneratorFaqs,
 } from "./fancy-text-generator";
+import {
+  CursiveGeneratorGuideBody,
+  cursiveGeneratorFaqs,
+} from "./cursive-generator";
+
 
 export type GuideContent = {
   Body: ComponentType;
@@ -150,6 +155,10 @@ export const guideContent: Record<string, GuideContent> = {
   "fancy-text-generator": {
     Body: FancyTextGeneratorGuideBody,
     faqs: fancyTextGeneratorFaqs,
+  },
+  "cursive-generator": {
+    Body: CursiveGeneratorGuideBody,
+    faqs: cursiveGeneratorFaqs,
   },
 };
 
