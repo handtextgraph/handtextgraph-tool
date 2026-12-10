@@ -350,10 +350,10 @@ export const guides: readonly Guide[] = [
       { href: "/calligraphy-generator", label: "Calligraphy Generator" },
       { href: "/handwriting-font", label: "Handwriting Font Generator" },
       { href: "/", label: "Text to Handwriting Converter" },
-      published: true,
+          ],
+    published: true,
       datePublished: "2026-12-10",
       readMinutes: 9,
-      ],
   },
 ];
 
