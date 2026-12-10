@@ -334,6 +334,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-08",
     readMinutes: 10,
   },
+  {
+    slug: "cursive-generator",
+    title: "How to Use a Cursive Generator",
+    description:
+      "Type a name or a quote, pick one of four cursive fonts or ten Unicode script styles, and export it as a PNG, JPG, or PDF — or copy it into a bio or caption.",
+    targetKeyword: "cursive generator",
+    toolHref: "/cursive-text-generator",
+    toolLabel: "Cursive Text Generator",
+    image: "/images/guides/cursive-generator.webp",
+    imageAlt:
+      "The words Happy Birthday, Sara in flowing blue cursive script on a white card",
+    relatedTools: [
+      { href: "/fancy-text-generator", label: "Fancy Text Generator" },
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/", label: "Text to Handwriting Converter" },
+      published: true,
+      datePublished: "2026-12-10",
+      readMinutes: 9,
+      ],
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
