@@ -353,7 +353,28 @@ export const guides: readonly Guide[] = [
           ],
     published: true,
       datePublished: "2026-12-10",
-      readMinutes: 9,
+    readMinutes: 9,
+  },
+  {
+    slug: "handwriting-worksheets",
+    title: "How to Make Handwriting Worksheets",
+    description:
+      "Make printable handwriting worksheets — name tracing, A–Z alphabet practice, and your own word lists on sky, grass, and ground guide lines, exported as a PDF or PNG.",
+    targetKeyword: "how to make handwriting worksheets",
+    toolHref: "/tools/handwriting-worksheet-generator",
+    toolLabel: "Handwriting Worksheet Generator",
+    image: "/images/guides/handwriting-worksheets.webp",
+    imageAlt:
+      "A name-tracing worksheet with Sara in solid blue print, a dotted tracing row, and blank guide-line rows",
+    relatedTools: [
+      { href: "/tools/handwriting-practice-paper", label: "Handwriting Practice Paper Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+      { href: "/", label: "Text to Handwriting Converter" },
+    ],
+    published: true,
+    datePublished: "2026-12-12",
+    readMinutes: 9,
   },
 ];
 
