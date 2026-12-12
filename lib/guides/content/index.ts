@@ -72,6 +72,10 @@ import {
   CursiveGeneratorGuideBody,
   cursiveGeneratorFaqs,
 } from "./cursive-generator";
+import {
+  HandwritingWorksheetsGuideBody,
+  handwritingWorksheetsFaqs,
+} from "./handwriting-worksheets";
 
 
 export type GuideContent = {
@@ -159,6 +163,10 @@ export const guideContent: Record<string, GuideContent> = {
   "cursive-generator": {
     Body: CursiveGeneratorGuideBody,
     faqs: cursiveGeneratorFaqs,
+  },
+  "handwriting-worksheets": {
+    Body: HandwritingWorksheetsGuideBody,
+    faqs: handwritingWorksheetsFaqs,
   },
 };
 
