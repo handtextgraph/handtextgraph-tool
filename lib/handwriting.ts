@@ -633,11 +633,13 @@ function drawLine(
   const intensity = style.pressure - settings.randomness * 0.06;
 
   if (isRtlLine(line)) {
-    // Right-to-left line: lay words out from the right edge, each word
-    // drawn as a unit so Arabic-script joining stays intact.
+    // Right-to-left line: lay words out from the right edge in typed
+    // order, so the first word typed sits at the right-hand end of
+    // the line. Each word is drawn as a unit so Arabic-script
+    // joining stays intact.
     const lineWidth = measureText(ctx, line, style, settings);
     let x = originX + lineWidth;
-    for (const token of line.split(/(\s+)/).reverse()) {
+    for (const token of line.split(/(\s+)/)) {
       if (!token) continue;
       if (/^\s+$/.test(token)) {
         for (let index = 0; index < token.length; index += 1) x -= settings.fontSize * 0.38 * settings.wordSpacing + settings.letterSpacing;
