@@ -376,6 +376,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-12",
     readMinutes: 9,
   },
+  {
+    slug: "hindi-urdu-handwriting",
+    title: "How to Convert Hindi and Urdu Text to Handwriting",
+    description:
+      "Convert Hindi and Urdu text to handwriting — Devanagari in Kalam, Urdu in Noto Nastaliq, mixed with English on one page, exported as PDF, PNG, or JPG.",
+    targetKeyword: "hindi and urdu text to handwriting",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/hindi-urdu-handwriting.webp",
+    imageAlt:
+      "A lined notebook page with Class Notes in blue cursive, a Hindi line in Devanagari, and an Urdu line in Nastaliq, beside a blue pen",
+    relatedTools: [
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/tools/text-to-handwriting-pdf", label: "Text to Handwriting PDF" },
+    ],
+    published: true,
+    datePublished: "2026-12-14",
+    readMinutes: 9,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {

@@ -76,6 +76,10 @@ import {
   HandwritingWorksheetsGuideBody,
   handwritingWorksheetsFaqs,
 } from "./handwriting-worksheets";
+import {
+  HindiUrduHandwritingGuideBody,
+  hindiUrduHandwritingFaqs,
+} from "./hindi-urdu-handwriting";
 
 
 export type GuideContent = {
@@ -167,6 +171,10 @@ export const guideContent: Record<string, GuideContent> = {
   "handwriting-worksheets": {
     Body: HandwritingWorksheetsGuideBody,
     faqs: handwritingWorksheetsFaqs,
+  },
+  "hindi-urdu-handwriting": {
+    Body: HindiUrduHandwritingGuideBody,
+    faqs: hindiUrduHandwritingFaqs,
   },
 };
 
