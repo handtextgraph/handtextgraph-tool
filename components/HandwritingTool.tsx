@@ -115,7 +115,7 @@ Action: draft the guide outline before Friday.`,
     text: `Class Notes — Photosynthesis
 
 Plants convert light energy into chemical energy.
-प्रकाश संश्लेषण में पौधे सूर्य के प्रकाश का उपयोग करते हैं۔
+प्रकाश संश्लेषण में पौधे सूर्य के प्रकाश का उपयोग करते हैं।
 پودے سورج کی روشنی سے توانائی بناتے ہیں۔`,
   },
   {
