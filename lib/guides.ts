@@ -397,6 +397,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-14",
     readMinutes: 9,
   },
+  {
+    slug: "handwritten-christmas-card",
+    title: "How to Make a Handwritten Christmas Card",
+    description:
+      "Make a handwritten Christmas card message with the text to handwriting converter — Soft Cursive on blank A5, print on card stock or send as a PNG, with original message examples.",
+    targetKeyword: "handwritten christmas card",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/handwritten-christmas-card.webp",
+    imageAlt:
+      "A cream Christmas card with Merry Christmas in flowing blue cursive beside a blue pen and a small green pine sprig",
+    relatedTools: [
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+    ],
+    published: true,
+    datePublished: "2026-12-16",
+    readMinutes: 9,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
