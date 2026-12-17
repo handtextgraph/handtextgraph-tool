@@ -418,6 +418,30 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-16",
     readMinutes: 9,
   },
+  {
+    slug: "cursive-laws-by-state",
+    title: "Cursive Is Back: Which States Require It in 2026",
+    description:
+      "24 states now require cursive in public schools — 17 by law, 7 by standards — after Idaho, Georgia, New Jersey, Pennsylvania and Florida added it in 2025-2026. Full state-by-state list, checked 17 December 2026.",
+    targetKeyword: "states that require cursive",
+    toolHref: "/cursive-text-generator",
+    toolLabel: "Cursive Text Generator",
+    image: "/images/guides/cursive-laws-by-state.webp",
+    imageAlt:
+      "An open lined notebook with the cursive alphabet written in blue ink beside a blue fountain pen",
+    relatedTools: [
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      {
+        href: "/tools/handwriting-worksheet-generator",
+        label: "Handwriting Worksheet Generator",
+      },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+    ],
+    published: true,
+    datePublished: "2026-12-17",
+    readMinutes: 8,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {

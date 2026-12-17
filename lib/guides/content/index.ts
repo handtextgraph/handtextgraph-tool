@@ -84,6 +84,10 @@ import {
   HandwrittenChristmasCardGuideBody,
   handwrittenChristmasCardFaqs,
 } from "./handwritten-christmas-card";
+import {
+  CursiveLawsByStateGuideBody,
+  cursiveLawsByStateFaqs,
+} from "./cursive-laws-by-state";
 
 
 export type GuideContent = {
@@ -183,6 +187,10 @@ export const guideContent: Record<string, GuideContent> = {
   "handwritten-christmas-card": {
     Body: HandwrittenChristmasCardGuideBody,
     faqs: handwrittenChristmasCardFaqs,
+  },
+  "cursive-laws-by-state": {
+    Body: CursiveLawsByStateGuideBody,
+    faqs: cursiveLawsByStateFaqs,
   },
 };
 
