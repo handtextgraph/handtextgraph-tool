@@ -442,6 +442,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-17",
     readMinutes: 8,
   },
+  {
+    slug: "handwritten-thank-you-note",
+    title: "How to Write a Handwritten Thank-You Note",
+    description:
+      "Write a handwritten thank-you note with the text to handwriting converter — name the specific gift, add one true sentence, print on A5 card stock or send as a PNG, with original examples.",
+    targetKeyword: "handwritten thank you note",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/handwritten-thank-you-note.webp",
+    imageAlt:
+      "A cream thank-you note card with Thank You in flowing blue cursive beside a blue fountain pen and a sprig of greenery",
+    relatedTools: [
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/signature-generator", label: "Signature Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+    ],
+    published: true,
+    datePublished: "2026-12-19",
+    readMinutes: 8,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
