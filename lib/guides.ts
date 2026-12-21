@@ -463,6 +463,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-19",
     readMinutes: 8,
   },
+  {
+    slug: "letter-from-santa",
+    title: "How to Write a Letter from Santa",
+    description:
+      "Write a letter from Santa with the text to handwriting converter — type the reply yourself, render it in Soft Cursive on blank paper, print it for Christmas Eve or morning, with original example letters.",
+    targetKeyword: "letter from santa",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/letter-from-santa.webp",
+    imageAlt:
+      "A cream sheet of paper with Dear Emma written in blue cursive beside a blue fountain pen, a pine sprig and a red ribbon",
+    relatedTools: [
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/signature-generator", label: "Signature Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+    ],
+    published: true,
+    datePublished: "2026-12-21",
+    readMinutes: 8,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
