@@ -484,6 +484,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-21",
     readMinutes: 8,
   },
+  {
+    slug: "handwritten-birthday-card",
+    title: "How to Make a Handwritten Birthday Card",
+    description:
+      "Make a handwritten birthday card with the text to handwriting converter — what to write by relationship, milestone and belated wording, Soft Cursive on blank A5, print on card stock or send as a PNG.",
+    targetKeyword: "handwritten birthday card",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/handwritten-birthday-card.webp",
+    imageAlt:
+      "A cream birthday card with Happy Birthday in flowing blue cursive beside a blue fountain pen and a sprig of greenery",
+    relatedTools: [
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/signature-generator", label: "Signature Generator" },
+      { href: "/invitation-maker", label: "Invitation Maker" },
+    ],
+    published: true,
+    datePublished: "2026-12-23",
+    readMinutes: 8,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
