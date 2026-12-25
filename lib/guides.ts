@@ -505,6 +505,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-23",
     readMinutes: 8,
   },
+  {
+    slug: "handwritten-new-year-card",
+    title: "How to Write a Handwritten New Year Card",
+    description:
+      "Write a handwritten New Year card with the text to handwriting converter — one line looking back, one line looking ahead, original examples by relationship, Soft Cursive on blank A5.",
+    targetKeyword: "handwritten new year card",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/handwritten-new-year-card.webp",
+    imageAlt:
+      "A cream New Year card with Happy New Year in flowing blue cursive beside a blue fountain pen and small gold sparkles",
+    relatedTools: [
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/signature-generator", label: "Signature Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+    ],
+    published: true,
+    datePublished: "2026-12-25",
+    readMinutes: 8,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
