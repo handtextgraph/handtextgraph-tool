@@ -100,6 +100,10 @@ import {
   HandwrittenBirthdayCardGuideBody,
   handwrittenBirthdayCardFaqs,
 } from "./handwritten-birthday-card";
+import {
+  HandwrittenNewYearCardGuideBody,
+  handwrittenNewYearCardFaqs,
+} from "./handwritten-new-year-card";
 
 
 export type GuideContent = {
@@ -215,6 +219,10 @@ export const guideContent: Record<string, GuideContent> = {
   "handwritten-birthday-card": {
     Body: HandwrittenBirthdayCardGuideBody,
     faqs: handwrittenBirthdayCardFaqs,
+  },
+  "handwritten-new-year-card": {
+    Body: HandwrittenNewYearCardGuideBody,
+    faqs: handwrittenNewYearCardFaqs,
   },
 };
 
