@@ -60,7 +60,7 @@ export const handwrittenChristmasCardFaqs: readonly {
   {
     question: "Can I use the same method for New Year cards?",
     answer:
-      "Yes, nothing about the method is Christmas-specific. Swap the message for a New Year greeting, keep the same blank paper, centred alignment, and ink, and the page works exactly the same way. It is a good option for the cards that go out after 25 December, for colleagues returning in January, and for anyone whose Christmas card would arrive late — a New Year card sent on time reads better than a Christmas card sent in the new year. The example messages in this guide include New Year lines you can adapt.",
+      "Yes, nothing about the method is Christmas-specific. Swap the message for a New Year greeting, keep the same blank paper, centred alignment, and ink, and the page works exactly the same way. It is a good option for the cards that go out after 25 December, for colleagues returning in January, and for anyone whose Christmas card would arrive late — a New Year card sent on time reads better than a Christmas card sent in the new year. For what to write, the handwritten New Year card guide on this site covers the message itself — one line looking back, one line looking ahead, with examples by relationship.",
   },
 ];
 
@@ -300,7 +300,17 @@ export function HandwrittenChristmasCardGuideBody() {
         missed, and anyone whose Christmas card would now arrive late.
         A New Year card sent on time always reads better than a
         Christmas card sent in January, and changing the greeting is
-        the only edit the page needs.
+        the only edit the page needs. For the words themselves, see
+        the{" "}
+        <Link href="/guides/handwritten-new-year-card">
+          handwritten New Year card guide
+        </Link>
+        , which covers what to write by relationship; the same method
+        also makes a{" "}
+        <Link href="/guides/handwritten-birthday-card">
+          handwritten birthday card
+        </Link>{" "}
+        when that occasion comes round.
       </p>
 
       <h2>What this method does not do</h2>
