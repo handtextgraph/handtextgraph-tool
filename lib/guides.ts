@@ -526,6 +526,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-25",
     readMinutes: 8,
   },
+  {
+    slug: "handwritten-new-year-resolutions",
+    title: "How to Write Handwritten New Year Resolutions",
+    description:
+      "Write handwritten New Year resolutions that survive February — specific, small, dated lines, original examples by area, a one-page layout, Soft Cursive on lined paper.",
+    targetKeyword: "handwritten new year resolutions",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/handwritten-new-year-resolutions.webp",
+    imageAlt:
+      "A cream lined page with My 2027 Resolutions and a short list in flowing blue cursive beside a blue fountain pen and small gold sparkles",
+    relatedTools: [
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+    ],
+    published: true,
+    datePublished: "2026-12-27",
+    readMinutes: 8,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {

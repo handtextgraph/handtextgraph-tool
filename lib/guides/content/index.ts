@@ -104,6 +104,10 @@ import {
   HandwrittenNewYearCardGuideBody,
   handwrittenNewYearCardFaqs,
 } from "./handwritten-new-year-card";
+import {
+  HandwrittenNewYearResolutionsGuideBody,
+  handwrittenNewYearResolutionsFaqs,
+} from "./handwritten-new-year-resolutions";
 
 
 export type GuideContent = {
@@ -223,6 +227,10 @@ export const guideContent: Record<string, GuideContent> = {
   "handwritten-new-year-card": {
     Body: HandwrittenNewYearCardGuideBody,
     faqs: handwrittenNewYearCardFaqs,
+  },
+  "handwritten-new-year-resolutions": {
+    Body: HandwrittenNewYearResolutionsGuideBody,
+    faqs: handwrittenNewYearResolutionsFaqs,
   },
 };
 
