@@ -306,7 +306,11 @@ export function HandwrittenNewYearCardGuideBody() {
         steps. The second is the resolution lecture: telling someone
         what their year should fix, however kindly meant, turns a
         greeting into homework. Wish them well; let them choose their
-        own resolutions. The third is waiting for a perfect moment
+        own resolutions — and if you are writing your own, the{" "}
+        <Link href="/guides/handwritten-new-year-resolutions">
+          handwritten New Year resolutions guide
+        </Link>{" "}
+        covers that page. The third is waiting for a perfect moment
         that January does not contain — the good card sent in the
         first fortnight beats the perfect card still being planned in
         February, and a rendered PNG sent on New Year&rsquo;s Day
