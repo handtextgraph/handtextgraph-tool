@@ -547,6 +547,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-27",
     readMinutes: 8,
   },
+  {
+    slug: "handwritten-journal",
+    title: "How to Start a Handwritten Journal",
+    description:
+      "Start a handwritten journal that survives February — a five-minute daily layout, original prompts by situation, restarting after missed days, Soft Cursive on lined paper.",
+    targetKeyword: "handwritten journal",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/handwritten-journal.webp",
+    imageAlt:
+      "An open cream lined journal with 1 January 2027 in flowing blue cursive beside a blue fountain pen and small gold sparkles",
+    relatedTools: [
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+    ],
+    published: true,
+    datePublished: "2026-12-29",
+    readMinutes: 8,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {

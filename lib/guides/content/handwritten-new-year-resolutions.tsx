@@ -211,7 +211,12 @@ export function HandwrittenNewYearResolutionsGuideBody() {
         dates are the layout&rsquo;s hardest-working lines: they
         turn one January promise into four appointments, so a
         resolution that slips in February has a scheduled restart
-        instead of a quiet funeral. The same one-page discipline
+        instead of a quiet funeral. Keeping that habit between reviews is what a daily journal is for — the{" "}
+        <Link href="/guides/handwritten-journal">
+          handwritten journal guide
+        </Link>{" "}
+        covers the five-minute version.{" "}
+        The same one-page discipline
         makes the{" "}
         <Link href="/guides/handwritten-notes">
           handwritten notes
