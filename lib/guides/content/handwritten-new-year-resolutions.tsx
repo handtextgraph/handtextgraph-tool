@@ -242,7 +242,7 @@ export function HandwrittenNewYearResolutionsGuideBody() {
         </Link>{" "}
         covers the greeting version — one line looking back, one
         line looking ahead — while this page is the promise you
-        make to yourself.
+        make to yourself.{" "} For the full letter version — prompts, example openings, sealing and storing it — see the{" "} <Link href="/guides/letter-to-your-future-self">letter to your future self guide</Link>.
       </p>
 
       <h2>Turning the list into a handwritten page</h2>
