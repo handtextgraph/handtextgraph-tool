@@ -112,6 +112,10 @@ import {
   HandwrittenJournalGuideBody,
   handwrittenJournalFaqs,
 } from "./handwritten-journal";
+import {
+  LetterToYourFutureSelfGuideBody,
+  letterToYourFutureSelfFaqs,
+} from "./letter-to-your-future-self";
 
 export type GuideContent = {
   Body: ComponentType;
@@ -238,6 +242,10 @@ export const guideContent: Record<string, GuideContent> = {
   "handwritten-journal": {
     Body: HandwrittenJournalGuideBody,
     faqs: handwrittenJournalFaqs,
+  },
+  "letter-to-your-future-self": {
+    Body: LetterToYourFutureSelfGuideBody,
+    faqs: letterToYourFutureSelfFaqs,
   },
 };
 

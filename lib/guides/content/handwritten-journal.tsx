@@ -189,7 +189,7 @@ export function HandwrittenJournalGuideBody() {
           handwritten New Year resolutions guide
         </Link>{" "}
         covers the review dates, and the journal is where those
-        reviews get written down.
+        reviews get written down.{" "} A sealed <Link href="/guides/letter-to-your-future-self">letter to your future self</Link>{" "} tucked inside the front cover makes a good first entry to write towards.
       </p>
       <p>
         <strong>First page of 2027.</strong>{" "}
