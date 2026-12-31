@@ -568,6 +568,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-29",
     readMinutes: 8,
   },
+  {
+    slug: "letter-to-your-future-self",
+    title: "How to Write a Letter to Your Future Self",
+    description:
+      "Write a letter to your future self worth opening — pick the opening date, six prompts, original example openings and closings, seal and store it, Soft Cursive on blank paper.",
+    targetKeyword: "letter to your future self",
+    toolHref: "/",
+    toolLabel: "Text to Handwriting Converter",
+    image: "/images/guides/letter-to-your-future-self.webp",
+    imageAlt:
+      "A cream sheet with Dear Future Me in flowing blue cursive beside a sealed cream envelope and a blue fountain pen",
+    relatedTools: [
+      { href: "/calligraphy-generator", label: "Calligraphy Generator" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/handwriting-font", label: "Handwriting Font Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+    ],
+    published: true,
+    datePublished: "2026-12-31",
+    readMinutes: 8,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
