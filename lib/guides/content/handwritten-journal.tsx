@@ -190,6 +190,11 @@ export function HandwrittenJournalGuideBody() {
         </Link>{" "}
         covers the review dates, and the journal is where those
         reviews get written down.{" "} A sealed <Link href="/guides/letter-to-your-future-self">letter to your future self</Link>{" "} tucked inside the front cover makes a good first entry to write towards.
+        {" "} If the hand itself is the resolution, the{" "}
+        <Link href="/guides/improve-your-handwriting">
+          improve your handwriting guide
+        </Link>{" "}
+        gives it a fifteen-minute daily routine.
       </p>
       <p>
         <strong>First page of 2027.</strong>{" "}

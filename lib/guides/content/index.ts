@@ -116,6 +116,10 @@ import {
   LetterToYourFutureSelfGuideBody,
   letterToYourFutureSelfFaqs,
 } from "./letter-to-your-future-self";
+import {
+  ImproveYourHandwritingGuideBody,
+  improveYourHandwritingFaqs,
+} from "./improve-your-handwriting";
 
 export type GuideContent = {
   Body: ComponentType;
@@ -246,6 +250,10 @@ export const guideContent: Record<string, GuideContent> = {
   "letter-to-your-future-self": {
     Body: LetterToYourFutureSelfGuideBody,
     faqs: letterToYourFutureSelfFaqs,
+  },
+  "improve-your-handwriting": {
+    Body: ImproveYourHandwritingGuideBody,
+    faqs: improveYourHandwritingFaqs,
   },
 };
 
