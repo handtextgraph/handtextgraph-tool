@@ -589,6 +589,27 @@ export const guides: readonly Guide[] = [
     datePublished: "2026-12-31",
     readMinutes: 8,
   },
+  {
+    slug: "improve-your-handwriting",
+    title: "How to Improve Your Handwriting",
+    description:
+      "Improve your handwriting with a fifteen-minute daily routine — diagnose legibility, consistency or speed first, practise one letter family a day, and check progress weekly.",
+    targetKeyword: "how to improve your handwriting",
+    toolHref: "/tools/handwriting-practice-paper",
+    toolLabel: "Handwriting Practice Paper Generator",
+    image: "/images/guides/improve-your-handwriting.webp",
+    imageAlt:
+      "An open cream lined practice notebook with rows of Aa Bb Cc in blue cursive beside a blue fountain pen",
+    relatedTools: [
+      { href: "/tools/handwriting-worksheet-generator", label: "Handwriting Worksheet Generator" },
+      { href: "/", label: "Text to Handwriting Converter" },
+      { href: "/cursive-text-generator", label: "Cursive Text Generator" },
+      { href: "/tools/handwritten-notes", label: "Handwritten Notes" },
+    ],
+    published: true,
+    datePublished: "2027-01-02",
+    readMinutes: 9,
+  },
 ];
 
 export function getPublishedGuides(): Guide[] {
